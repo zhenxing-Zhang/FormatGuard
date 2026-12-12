@@ -1,0 +1,42 @@
+格审 FormatGuard · 第三方开源组件许可声明（Third-Party Open-Source Notices）
+================================================================================
+
+「格审 FormatGuard」主程序为闭源免费软件（详见 LICENSE.txt）。其打包发布的可执行
+安装包内仅包含以下遵循宽松开源许可（或含官方打包豁免条款）的第三方运行库，均合法
+支持闭源二进制分发，不附带任何第三方商业字库文件：
+
+1. Python Runtime & Standard Library
+   - License: Python Software Foundation License (PSF-2.0)
+   - Copyright © Python Software Foundation. All rights reserved.
+   - https://docs.python.org/3/license.html
+
+2. lxml (XML / OOXML 解析与无损写入引擎)
+   - License: BSD 3-Clause License
+   - Copyright © Infrae / lxml contributors. All rights reserved.
+   - https://lxml.de/
+
+3. pywebview (Windows 原生 WebView2 桌面容器)
+   - License: BSD 3-Clause License
+   - Copyright © Roman Sirokov & pywebview contributors.
+   - https://pywebview.flowrl.com/
+
+4. pywin32 (Windows Win32 API 与 Office/WPS COM 桥接库)
+   - License: Python Software Foundation License (PSF)
+   - Copyright © Mark Hammond & pywin32 contributors.
+   - https://github.com/mhammond/pywin32
+
+5. pythonnet & clr_loader (Windows .NET / WebView2 宿主桥接)
+   - License: MIT License
+   - Copyright © Python.NET contributors.
+   - https://pythonnet.github.io/
+
+6. PyInstaller (Windows 可执行程序打包引导器)
+   - License: GNU General Public License v2 with Bootloader Exception
+   - 说明：PyInstaller 官方特别豁免条款明确允许使用其引导器打包并分发闭源免费或
+     商业可执行程序，GPL 条款不延伸至开发者原创业务代码。
+   - https://pyinstaller.org/en/stable/license.html
+
+================================================================================
+All third-party trademarks (Microsoft Windows, Microsoft Word, Microsoft Edge
+WebView2, WPS Office) belong to their respective owners. No proprietary font
+files are bundled in this distribution.

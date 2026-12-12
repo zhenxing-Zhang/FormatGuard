@@ -1,0 +1,61 @@
+格审 FormatGuard 最终用户许可协议与免责声明（EULA）
+================================================================
+
+版本适用：格审 FormatGuard v1.0.0 及后续公开发布的二进制安装包版本
+版权所有 © 2026 格审 FormatGuard 作者。保留所有权利（All Rights Reserved）。
+
+请您在下载、安装或使用「格审 FormatGuard」（以下简称“本软件”）前仔细阅读本协议。
+一旦您开始运行或使用本软件，即视为您已充分理解并同意接受本协议的全部条款。
+
+一、授权范围（免费使用，闭源保留版权）
+----------------------------------------------------------------
+1. 本软件以「闭源免费软件（Freeware）」形式公开发布，仅提供可执行安装包，不公开源代码。
+2. 作者授予您一项非独占、不可转让、全球范围的免费使用许可：您可以在个人电脑、高校科研设备、
+   企事业单位办公及内网终端上免费安装、复制和使用本软件用于文档格式审查与排版修复。
+3. 本软件的全部著作权、商标标识、图标设计、程序架构及底层代码归原作者独家所有。
+
+二、使用限制（禁止行为）
+----------------------------------------------------------------
+未经作者书面许可，您不得：
+1. 对本软件的可执行程序进行反编译、反汇编、逆向工程或试图提取源代码；
+2. 去除、篡改本软件的版权标识、图标、名称或本许可协议文件；
+3. 将本软件重新打包捆绑广告、木马、付费下载器或以任何形式进行商业转售、出租或收费分发；
+4. 冒充官方名义在其他渠道分发经二次修改的安装包。
+
+欢迎在注明官方原始发布页链接的前提下，原封不动地向同事、同学及单位内部免费分享官方原版压缩包。
+
+三、隐私与数据安全声明
+----------------------------------------------------------------
+1. 本软件设计为 100% 纯离线本地桌面工具，不包含任何网络上传、云端 AI 调用或用户行为统计模块。
+2. 所有文档解析、规则比对与格式修复均在您本机内存与本地磁盘完成，不会向任何外部服务器发送文档内容。
+3. 本软件遵循“原稿只读保护”设计原则，默认将修订结果另存为新文件，不直接覆写您的原始文档。
+
+四、免责声明（按“现状”提供）
+----------------------------------------------------------------
+1. 本软件按“现状（AS IS）”免费提供，不附带任何明示或默示的担保，包括但不限于对特定用途适用性、
+   零缺陷或不中断运行的担保。
+2. 尽管本软件经过多轮自动化测试并采用无损 OOXML 写入与原稿隔离机制，但在极少数结构异常、损坏、
+   或含特殊第三方插件对象的复杂文档中，仍可能出现个别格式判断偏差或排版差异。
+3. 请您在正式提交、打印、答辩、归档或上报重要文件前，务必先备份原始文档，并在 Microsoft Word 或
+   WPS Office 中亲自审阅确认本软件生成的修订副本/定稿内容。
+4. 在适用法律允许的最大范围内，作者不对因使用或无法使用本软件而导致的任何直接、间接、附带或
+   后果性损失（包括但不限于数据丢失、排版返工、延误提交等）承担赔偿责任。
+
+五、第三方声明
+----------------------------------------------------------------
+本软件运行及联动可能涉及以下第三方系统组件或办公软件，其商标与版权分别归各自权利人所有：
+- Microsoft Windows、Microsoft Word、Microsoft Edge WebView2（Microsoft Corporation）
+- WPS Office（金山办公软件股份有限公司）
+- 打包内含的部分开源运行库（如 Python Runtime、lxml、pywebview、pywin32）分别遵循其各自的开源许可协议。
+- 本软件安装包不附带任何第三方商业字库文件，请确保本机依法使用操作系统或正版字库。
+
+----------------------------------------------------------------
+END-USER LICENSE AGREEMENT & DISCLAIMER (ENGLISH SUMMARY)
+
+FormatGuard ("the Software") is distributed as closed-source Freeware (binary-only).
+You are granted a free, non-exclusive, non-transferable license to use the Software for personal,
+academic, research, and internal workplace document auditing. Reverse engineering, decompilation,
+adware repackaging, or unauthorized commercial resale is strictly prohibited. The Software runs
+100% offline with zero telemetry and never overwrites original documents. THE SOFTWARE IS PROVIDED
+"AS IS", WITHOUT WARRANTY OF ANY KIND; users must back up important files and review final outputs
+in Word/WPS prior to official submission. All rights reserved by the author.

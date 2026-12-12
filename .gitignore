@@ -1,0 +1,22 @@
+﻿# IRONCLAD GUARD: NEVER commit source code, binaries, or user documents into the Public repo tree!
+# Upload release .zip archives ONLY via GitHub Releases UI (not git commit).
+*.py
+*.pyc
+*.js
+*.css
+*.html
+*.spec
+*.ps1
+*.bat
+*.vbs
+*.zip
+*.exe
+*.dll
+*.docx
+*.doc
+*.wps
+*.pdf
+.venv/
+dist/
+build/
+__pycache__/
