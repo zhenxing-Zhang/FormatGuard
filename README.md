@@ -65,7 +65,7 @@
 
 > **如何核验下载包未被篡改（PowerShell）**：
 > ```powershell
-> Get-FileHash .\格审_FormatGuard_Win10_Win11_x64.zip -Algorithm SHA256
+> Get-FileHash .\FormatGuard_Win10_Win11_x64.zip -Algorithm SHA256
 > ```
 > 核对结果与上表及 [SHA256SUMS.txt](SHA256SUMS.txt) 完全一致即可放心运行。
 

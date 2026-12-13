@@ -20,8 +20,8 @@
 ## 1. Download, Extraction & First Launch
 
 ### 1.1 Choose Your Package (100% Identical Features)
-- **Windows 10 (1809+) / Windows 11 (64-bit)**: Download `格审_FormatGuard_Win10_Win11_x64.zip` (16.91 MB). Runs out of the box with zero runtime dependencies.
-- **Windows 7 SP1 (32-bit / 64-bit) & Legacy PCs**: Download `格审_FormatGuard_Win7_32位全兼容.zip` (13.60 MB). On a fresh Windows 7 SP1 machine, install once offline:
+- **Windows 10 (1809+) / Windows 11 (64-bit)**: Download `FormatGuard_Win10_Win11_x64.zip` (16.91 MB). Runs out of the box with zero runtime dependencies.
+- **Windows 7 SP1 (32-bit / 64-bit) & Legacy PCs**: Download `FormatGuard_Win7_32.zip` (13.60 MB). On a fresh Windows 7 SP1 machine, install once offline:
   1. **Microsoft Edge WebView2 Runtime v109 (x86 offline installer)**;
   2. If missing on older Win7 images: **Visual C++ 2015–2019 Redistributable (x86)** and **.NET Framework 4.7.2/4.8**.
 
@@ -36,7 +36,7 @@
 Because FormatGuard is distributed as freeware without a commercial EV code-signing certificate, Windows SmartScreen may show *"Windows protected your PC"* on first run:
 1. Verify the ZIP's SHA-256 hash against [SHA256SUMS.txt](../SHA256SUMS.txt):
    ```powershell
-   Get-FileHash .\格审_FormatGuard_Win10_Win11_x64.zip -Algorithm SHA256
+   Get-FileHash .\FormatGuard_Win10_Win11_x64.zip -Algorithm SHA256
    ```
 2. Click **"More info" → "Run anyway"**. You may disconnect from the internet before launching to verify its 100% offline execution.
 
