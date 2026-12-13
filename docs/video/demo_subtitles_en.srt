@@ -24,7 +24,7 @@ Once the workbench opens, you will see this clean drop zone ready for your repor
 
 7
 00:00:49,820 --> 00:00:59,280
-Step two: choose your formatting standard. In the top bar, pick a built-in preset like English Academic Report, Thesis, or Government Standard.
+Step two: choose your formatting standard. In the top bar, pick a built-in preset like English Academic Report, Thesis, or Official Standard.
 
 8
 00:00:59,560 --> 00:01:06,780

@@ -1,14 +1,16 @@
 # 格审 FormatGuard `v1.0.0` 正式发布
 
-**纯离线 · 免装 Python · 原稿绝对只读 · 双屏内嵌真实 Word / WPS 极速实时修订**
+**格盾工具架 GuardShelf 旗舰 #01 · 纯离线零上传 · 直接修改 OOXML XML 零 AI 幻觉 · 免装 Python · 双屏内嵌真实 Word / WPS 极速实时修订**
 
-### 本次发布包含两个版本（一码双包，功能完全一致）
+🌐 **官方静态主页（格盾工具架 GuardShelf）**：[https://zhenxing-zhang.github.io/](https://zhenxing-zhang.github.io/)
 
-1. **`FormatGuard_Win10_Win11_x64.zip`（24.18 MB）**
+### 本次发布包含两个版本（一码双包，功能完全一致，核心引擎已做 17 模块原生 C `.pyd` 加固）
+
+1. **`FormatGuard_Win10_Win11_x64.zip`（24.27 MB）**
    - 适用于 **Windows 10（1809+） / Windows 11 64 位**，解压双击 `格审_FormatGuard.exe` 直接启动，零额外组件依赖。
-2. **`FormatGuard_Win7_32.zip`（16.31 MB）**
+2. **`FormatGuard_Win7_32.zip`（16.40 MB）**
    - 适用于 **Windows 7 SP1（32 位 / 64 位）**、Win8、Win10、Win11 全通吃；
-   - 经全量 PE 二进制体检（45/45 项 `x86` 原生兼容，无 Win8/Win10 专属系统调用）；
+   - 经全量 PE 二进制体检（62/62 项 `x86` 原生兼容，无 Win8/Win10 专属系统调用）；
    - 老 Win7 电脑如首次运行缺少界面内核，仅需离线补装一次微软官方 **Edge WebView2 Runtime v109（x86）**（详见包内 `安装与使用说明.txt`）。
 
 ---
@@ -21,7 +23,7 @@
 - **表格与正文多余空行物理清除**：全覆盖单元格开头/段间/末尾与正文多余空回车，支持实时物理消除与一键撤回。
 - **多来源模板规范库**：内置常用科研/公文/论文/英文报告模板，支持导入 `.docx/.dotx/.doc/.wps` 范文或粘贴文字要求自动提取规则卡，并支持轻量微调与永久保存。
 - **「✓ 审查完毕」三选一灵活交付**：自由勾选保留**已修标亮修订版**（自动清光未修处花底纹，仅对已修处保留翠绿标亮 + 原生红线修订 + 原因批注气球）、**干净终稿**（零底纹零修订直接交付）与**实时修订副本**，原稿全程只读零改动。
-- **清爽 Word 级极简界面 · 中英双语 · 4 套 Metro 经典主题 · 一键直达反馈**。
+- **清爽 Word 级极简界面 · 中英双语 · 4 套 Metro 经典主题 · 纯手动检查更新 & 一键反馈**：平时 0 后台网络请求，右上角「关于/反馈」内可按需手动点击「检查新版本」（只读核对官网清单并一键跳转浏览器下载）或发送脱敏意见反馈。
 
 ---
 
@@ -29,7 +31,7 @@
 
 | 文件名 | 大小 | SHA-256 |
 | :--- | :---: | :--- |
-| `FormatGuard_Win10_Win11_x64.zip` | 24.18 MB | `6D52BED6144C164BE43B96424B18B7E8B1A02B12147ACD77E15405AB0A2C1ACD` |
-| `FormatGuard_Win7_32.zip` | 16.31 MB | `9C41F978EAA2D14210B27C19DA8FA741AB7FAACF05AF5F329DA8C8F64DF7B252` |
+| `FormatGuard_Win10_Win11_x64.zip` | 24.27 MB | `68E793C6A1B3AB898951B5A5B920CA0B26C732401C77C3267D6065132EDB1AD2` |
+| `FormatGuard_Win7_32.zip` | 16.40 MB | `70187513363213EFCB35CD2FCBC11E54AE45A661D67A4877D6DF4CDD8952B925` |
 
 > 使用前请阅读 `LICENSE.txt` 与 `THIRD_PARTY_LICENSES.txt`（闭源免费软件，仅发布安装包，不公开源码）。

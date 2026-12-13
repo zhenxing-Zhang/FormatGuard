@@ -20,8 +20,8 @@
 ## 1. Download, Extraction & First Launch
 
 ### 1.1 Choose Your Package (100% Identical Features)
-- **Windows 10 (1809+) / Windows 11 (64-bit)**: Download `FormatGuard_Win10_Win11_x64.zip` (24.18 MB). Runs out of the box with zero runtime dependencies.
-- **Windows 7 SP1 (32-bit / 64-bit) & Legacy PCs**: Download `FormatGuard_Win7_32.zip` (16.31 MB). On a fresh Windows 7 SP1 machine, install once offline:
+- **Windows 10 (1809+) / Windows 11 (64-bit)**: Download `FormatGuard_Win10_Win11_x64.zip` (24.27 MB). Runs out of the box with zero runtime dependencies.
+- **Windows 7 SP1 (32-bit / 64-bit) & Legacy PCs**: Download `FormatGuard_Win7_32.zip` (16.40 MB). On a fresh Windows 7 SP1 machine, install once offline:
   1. **Microsoft Edge WebView2 Runtime v109 (x86 offline installer)**;
   2. If missing on older Win7 images: **Visual C++ 2015–2019 Redistributable (x86)** and **.NET Framework 4.7.2/4.8**.
 
@@ -121,7 +121,7 @@ Select any combination of deliverables (your original file remains **100% untouc
 - **`Ctrl + Z`**: Multi-step global undo stack.
 - **`中 / EN`**: Instant bilingual switch across all UI controls, tooltips, and audit diagnostics.
 - **`Theme ▾`**: 4 serious, clutter-free Metro themes (Microsoft Blue, Soft Sage Green, Minimal Light, Nokia Dark).
-- **`Feedback`**: Built-in dialog with sanitized diagnostics (OS version, architecture, Office status — **never includes file paths or document text**). Supports one-click email submission on online PCs, or one-click Copy / Export `.txt` on offline machines.
+- **`About / Feedback`**: Built-in dialog featuring a strictly manual-click **`Check for Updates`** button (zero background traffic; reads the [GuardShelf Official Hub](https://zhenxing-zhang.github.io/) manifest only when clicked and offers a one-click browser download link) plus sanitized diagnostics (OS version, architecture, Office status — **never includes file paths or document text**) with one-click online submission or offline Copy / Export `.txt`.
 
 ---
 

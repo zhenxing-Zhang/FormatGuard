@@ -8,9 +8,9 @@
 
 ### 🌐 **English** ｜ **[简体中文](README_ZH.md)**
 
-**Version: `v1.0.0`** · **Zero Cloud / Zero Uploads / Zero AI Hallucinations** · **No Python Required** · **Strictly Read-Only Originals** · **Windows 7 (32-bit) – Windows 11 (64-bit)**
+**Version: `v1.0.0`** · **Part of [GuardShelf (`格盾工具架`)](https://zhenxing-zhang.github.io/)** · **Zero Cloud / Zero AI Hallucinations** · **No Python Required** · **Windows 7 (32-bit) – Windows 11 (64-bit)**
 
-📘 **[English User Manual](docs/USER_MANUAL_EN.md)** ｜ 📖 **[中文完整使用手册](docs/USER_MANUAL_ZH.md)** ｜ 🎬 **[Bilingual Video Script & SRT Subtitles](docs/video/VIDEO_SCRIPT_BILINGUAL.md)** ｜ ⬇️ **[Download from Releases](../../releases/latest)** ｜ 📜 **[License](LICENSE.txt)**
+🌐 **[Official Website (`GuardShelf`)](https://zhenxing-zhang.github.io/)** ｜ 📘 **[English User Manual](docs/USER_MANUAL_EN.md)** ｜ 📖 **[中文完整使用手册](docs/USER_MANUAL_ZH.md)** ｜ 🎬 **[Bilingual Video Script & SRT Subtitles](docs/video/VIDEO_SCRIPT_BILINGUAL.md)** ｜ ⬇️ **[Download from Releases](../../releases/latest)** ｜ 📜 **[License](LICENSE.txt)**
 
 </div>
 
@@ -61,8 +61,8 @@ Both packages offer **100% identical features** — portable, no Python installa
 
 | Edition | Supported Windows Versions | Size | SHA-256 Checksum | Download |
 | :--- | :--- | :---: | :--- | :--- |
-| **Windows 10 / 11 (64-bit Native)** | Windows 10 (1809+) / Windows 11 64-bit | 24.18 MB | `6D52BED6144C164BE43B96424B18B7E8B1A02B12147ACD77E15405AB0A2C1ACD` | [Download on Releases](../../releases/latest) |
-| **Windows 7 32-bit Universal** | **Windows 7 SP1 (32/64-bit)**, Win8, Win10, Win11 | 16.31 MB | `9C41F978EAA2D14210B27C19DA8FA741AB7FAACF05AF5F329DA8C8F64DF7B252` | [Download on Releases](../../releases/latest) |
+| **Windows 10 / 11 (64-bit Native)** | Windows 10 (1809+) / Windows 11 64-bit | 24.27 MB | `68E793C6A1B3AB898951B5A5B920CA0B26C732401C77C3267D6065132EDB1AD2` | [Download on Releases](../../releases/latest) |
+| **Windows 7 32-bit Universal** | **Windows 7 SP1 (32/64-bit)**, Win8, Win10, Win11 | 16.40 MB | `70187513363213EFCB35CD2FCBC11E54AE45A661D67A4877D6DF4CDD8952B925` | [Download on Releases](../../releases/latest) |
 
 > **Verify Archive Integrity (PowerShell)**:
 > ```powershell
@@ -83,18 +83,32 @@ Both packages offer **100% identical features** — portable, no Python installa
 
 ---
 
-## 4. Core Highlights
+## 4. Why Direct OOXML Editing Beats Cloud AI Formatting (Zero Hallucinations)
 
-- **100% Pure-Offline & Privacy-First**: Runs entirely locally with zero cloud APIs, zero document uploads, and zero telemetry — safe for offline workstations and everyday offices alike.
-- **Live Embedded Microsoft Word / WPS + Zero Zombie Processes**: ~260ms response per live fix inside real Word/WPS; built-in **Win32 Job Object** guard automatically saves and cleanly terminates any FormatGuard-spawned Office instance on exit.
-- **Six-Dimension Precision Auditing**: Strict font & `0.5 pt` size matching (separate CJK / Latin slots, protects equations & super/subscripts), L1–L5 headings, spacing & fake-indent cleanup, **physical blank-line removal in body paragraphs & table cells**, three-line/grid tables & captions, **smart penetration of large form-container cells** (proposal/mid-term/grant forms), and **full-stack equation auditing** (Word/WPS OMML, MathType/WPS OLE with `MACROBUTTON` auto-numbering, Word `#(1)` numbering, legacy `{ EQ ... }` fields, optional missing-number alerts, and 4-layer offline formula-image vs. real-figure classification with manual gray-zone confirmation).
-- **Bilingual UI (`EN / 中文`) & 4 Serious Metro Themes**: Instant language switch across UI, tooltips, rule cards, and diagnostics; resizable & collapsible Review Pane; 4 clutter-free themes (Microsoft Blue, Soft Sage Green, Minimal Light, Nokia Dark).
+Modern `.docx` files follow the open international **OOXML (ISO/IEC 29500)** standard (`ZIP + XML`). FormatGuard edits XML formatting attributes directly (or automates your local Word/WPS via official COM interfaces) rather than sending text through a generative LLM:
+
+| Dimension | FormatGuard (Deterministic Local XML Engine) | Typical Cloud AI / LLM Formatting Tools |
+| :--- | :--- | :--- |
+| **Privacy & Network** | **100% pure-offline core** — zero cloud uploads, works with the network unplugged | Typically requires uploading entire manuscripts to remote cloud servers |
+| **Zero AI Hallucinations** | Touches only XML style/font/spacing nodes — **never rewrites prose, drops clauses, or alters numbers** | Re-generating document text risks silent paraphrasing, dropped lines, or invented data |
+| **Equations & Tables** | Preserves native OMML, MathType OLE (with auto-numbers), legacy `EQ` fields & nested form tables | Frequently corrupts MathType OLE objects or breaks complex merged tables |
+| **Auditability & Undo** | Every change appears as native Word/WPS Track Changes with reason balloons, group/item undo & `Ctrl+Z` | Black-box full-document output that is slow and error-prone to verify line by line |
+| **Update & Feedback Control** | **Zero background traffic** — `Check for Updates` and `Feedback` run strictly on explicit manual click | Often requires account login, cloud telemetry, or recurring subscriptions |
 
 ---
 
-## 5. FAQ
+## 5. Core Highlights
+
+- **100% Pure-Offline & Privacy-First**: Runs entirely locally with zero cloud APIs, zero document uploads, and zero background network calls — safe for offline workstations and everyday offices alike.
+- **Live Embedded Microsoft Word / WPS + Zero Zombie Processes**: ~260ms response per live fix inside real Word/WPS; built-in **Win32 Job Object** guard automatically saves and cleanly terminates any FormatGuard-spawned Office instance on exit.
+- **Six-Dimension Precision Auditing**: Strict font & `0.5 pt` size matching (separate CJK / Latin slots, protects equations & super/subscripts), L1–L5 headings, spacing & fake-indent cleanup, **physical blank-line removal in body paragraphs & table cells**, three-line/grid tables & captions, **smart penetration of large form-container cells** (proposal/mid-term/grant forms), and **full-stack equation auditing** (Word/WPS OMML, MathType/WPS OLE with `MACROBUTTON` auto-numbering, Word `#(1)` numbering, legacy `{ EQ ... }` fields, optional missing-number alerts, and 4-layer offline formula-image vs. real-figure classification with manual gray-zone confirmation).
+- **Bilingual UI (`EN / 中文`), 4 Metro Themes & Strictly Opt-In Update Check**: Instant language switch across UI, tooltips, rule cards, and diagnostics; resizable & collapsible Review Pane; strictly manual-click `Check for Updates` inside **`About / Feedback`** linked to the **[GuardShelf Official Hub](https://zhenxing-zhang.github.io/)**.
+
+---
+
+## 6. FAQ
 
 - **Why does Windows SmartScreen show *"Windows protected your PC"*?**  
   FormatGuard is distributed as independent freeware without a commercial EV code-signing certificate. After verifying the SHA-256 checksum above, click **"More info" → "Run anyway"** (you can even disconnect your network before launching to verify its offline execution).
-- **How do I report a bug or request a feature?**  
-  Click **`Feedback`** in the top-right bar (one-click submission when online, or one-click Copy / Export `.txt` when offline — strictly sanitized with zero file paths or document text), or open an issue in [Issues](../../issues).
+- **How do I check for newer versions or submit feedback?**  
+  Click **`About / Feedback`** in the top-right bar. Core auditing makes zero network requests; only when you explicitly click **`Check for Updates`** (read-only manifest check with one-click browser jump to **[GuardShelf](https://zhenxing-zhang.github.io/#download)**) or **`Send to Developer Email`** will it touch the network. Offline PCs can use one-click Copy / Export `.txt`, or visit [Issues](../../issues) from a connected device.
