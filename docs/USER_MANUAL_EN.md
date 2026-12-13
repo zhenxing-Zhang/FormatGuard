@@ -20,8 +20,8 @@
 ## 1. Download, Extraction & First Launch
 
 ### 1.1 Choose Your Package (100% Identical Features)
-- **Windows 10 (1809+) / Windows 11 (64-bit)**: Download `FormatGuard_Win10_Win11_x64.zip` (16.91 MB). Runs out of the box with zero runtime dependencies.
-- **Windows 7 SP1 (32-bit / 64-bit) & Legacy PCs**: Download `FormatGuard_Win7_32.zip` (13.60 MB). On a fresh Windows 7 SP1 machine, install once offline:
+- **Windows 10 (1809+) / Windows 11 (64-bit)**: Download `FormatGuard_Win10_Win11_x64.zip` (24.18 MB). Runs out of the box with zero runtime dependencies.
+- **Windows 7 SP1 (32-bit / 64-bit) & Legacy PCs**: Download `FormatGuard_Win7_32.zip` (16.31 MB). On a fresh Windows 7 SP1 machine, install once offline:
   1. **Microsoft Edge WebView2 Runtime v109 (x86 offline installer)**;
   2. If missing on older Win7 images: **Visual C++ 2015–2019 Redistributable (x86)** and **.NET Framework 4.7.2/4.8**.
 

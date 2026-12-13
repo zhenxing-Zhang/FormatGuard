@@ -62,8 +62,8 @@
 
 | 版本 | 适用操作系统 | 体积 | 文件校验码（SHA-256） | 下载入口 |
 | :--- | :--- | :---: | :--- | :--- |
-| **Win10 / Win11 64 位原生版** | Windows 10（1809+）/ Windows 11 64 位 | 16.91 MB | `5CB6668778BFC366E3DFB671ADA7167AF803792F1882AD2CB88F08CCA29923B7` | [Releases 页面下载](../../releases/latest) |
-| **Win7 32 位全兼容版** | **Windows 7 SP1（32/64 位）**、Win8、Win10、Win11 全通吃 | 13.60 MB | `C86C062EDC3C4821B901F2D8521C9C4B00CA710207A4C6D956532B6884212146` | [Releases 页面下载](../../releases/latest) |
+| **Win10 / Win11 64 位原生版** | Windows 10（1809+）/ Windows 11 64 位 | 24.18 MB | `6D52BED6144C164BE43B96424B18B7E8B1A02B12147ACD77E15405AB0A2C1ACD` | [Releases 页面下载](../../releases/latest) |
+| **Win7 32 位全兼容版** | **Windows 7 SP1（32/64 位）**、Win8、Win10、Win11 全通吃 | 16.31 MB | `9C41F978EAA2D14210B27C19DA8FA741AB7FAACF05AF5F329DA8C8F64DF7B252` | [Releases 页面下载](../../releases/latest) |
 
 > **如何核验下载包未被篡改（PowerShell）**：
 > ```powershell

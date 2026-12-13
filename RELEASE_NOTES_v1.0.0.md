@@ -4,9 +4,9 @@
 
 ### 本次发布包含两个版本（一码双包，功能完全一致）
 
-1. **`FormatGuard_Win10_Win11_x64.zip`（16.91 MB）**
+1. **`FormatGuard_Win10_Win11_x64.zip`（24.18 MB）**
    - 适用于 **Windows 10（1809+） / Windows 11 64 位**，解压双击 `格审_FormatGuard.exe` 直接启动，零额外组件依赖。
-2. **`FormatGuard_Win7_32.zip`（13.60 MB）**
+2. **`FormatGuard_Win7_32.zip`（16.31 MB）**
    - 适用于 **Windows 7 SP1（32 位 / 64 位）**、Win8、Win10、Win11 全通吃；
    - 经全量 PE 二进制体检（45/45 项 `x86` 原生兼容，无 Win8/Win10 专属系统调用）；
    - 老 Win7 电脑如首次运行缺少界面内核，仅需离线补装一次微软官方 **Edge WebView2 Runtime v109（x86）**（详见包内 `安装与使用说明.txt`）。
@@ -29,7 +29,7 @@
 
 | 文件名 | 大小 | SHA-256 |
 | :--- | :---: | :--- |
-| `FormatGuard_Win10_Win11_x64.zip` | 16.91 MB | `5CB6668778BFC366E3DFB671ADA7167AF803792F1882AD2CB88F08CCA29923B7` |
-| `FormatGuard_Win7_32.zip` | 13.60 MB | `C86C062EDC3C4821B901F2D8521C9C4B00CA710207A4C6D956532B6884212146` |
+| `FormatGuard_Win10_Win11_x64.zip` | 24.18 MB | `6D52BED6144C164BE43B96424B18B7E8B1A02B12147ACD77E15405AB0A2C1ACD` |
+| `FormatGuard_Win7_32.zip` | 16.31 MB | `9C41F978EAA2D14210B27C19DA8FA741AB7FAACF05AF5F329DA8C8F64DF7B252` |
 
 > 使用前请阅读 `LICENSE.txt` 与 `THIRD_PARTY_LICENSES.txt`（闭源免费软件，仅发布安装包，不公开源码）。

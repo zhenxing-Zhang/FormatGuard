@@ -20,8 +20,8 @@
 ## 1. 下载、解压与首次启动
 
 ### 1.1 选择合适版本（两版功能 100% 一致）
-- **Win10 / Win11 64 位电脑**：下载 `FormatGuard_Win10_Win11_x64.zip`（16.91 MB），**开箱即用**，无需安装 Python 或任何运行库。
-- **Win7（32/64 位）或老办公机**：下载 `FormatGuard_Win7_32.zip`（13.60 MB）。首次运行需确保系统具备：
+- **Win10 / Win11 64 位电脑**：下载 `FormatGuard_Win10_Win11_x64.zip`（24.18 MB），**开箱即用**，无需安装 Python 或任何运行库。
+- **Win7（32/64 位）或老办公机**：下载 `FormatGuard_Win7_32.zip`（16.31 MB）。首次运行需确保系统具备：
   1. **Windows 7 SP1**；
   2. 微软官方 **Microsoft Edge WebView2 Runtime v109（x86 离线版）**；
   3. 如老系统缺基础组件，补装 **Visual C++ 2015–2019 Redistributable (x86)** 与 **.NET Framework 4.7.2/4.8**（装完一次后即可永久离线运行）。
