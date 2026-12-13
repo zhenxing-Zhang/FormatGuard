@@ -26,7 +26,7 @@
 
 ![格审 FormatGuard 全流程动态演示](assets/demo_preview.gif)
 
-🎬 **完整 04:51 带英文口语配音 + 中英双语硬字幕 1080p 教程视频**：请在 **[Releases 页面](../../releases/latest)** 下载观看 `FormatGuard_Demo_Tutorial_1080p_Bilingual.mp4`（10.82 MB）  
+🎬 **完整 `04:37` 全英文界面与 Word 实操演示视频（自然英文口语配音 + 底部中英双语硬字幕，1080p · 8.40 MB）**：请在 **[Releases 页面](../../releases/latest)** 下载观看 `FormatGuard_Demo_Tutorial_1080p_Bilingual.mp4`  
 📄 配套双语分镜脚本与 `.srt` 字幕：[VIDEO_SCRIPT_BILINGUAL.md](docs/video/VIDEO_SCRIPT_BILINGUAL.md) ｜ [双语字幕](docs/video/demo_subtitles_bilingual.srt) ｜ [EN CC](docs/video/demo_subtitles_en.srt) ｜ [中文 CC](docs/video/demo_subtitles_zh.srt)
 
 </div>

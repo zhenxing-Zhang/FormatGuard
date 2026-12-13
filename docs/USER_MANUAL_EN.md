@@ -46,7 +46,7 @@ Because FormatGuard is distributed as freeware without a commercial EV code-sign
 
 Click **`EN`** in the top-right bar to switch the entire workbench, tooltips, rule cards, and audit diagnostics into English:
 
-![FormatGuard Pure English Workbench](../assets/screenshots/05_workbench_en.png)
+![FormatGuard Pure English Workbench](../assets/screenshots_en/en_02_workbench_detail_repaired.png)
 
 ### Key Areas
 - **Top Bar**: `File ▾` (open `.docx/.doc/.wps` or drag & drop), `Templates ▾` & preset selector, `Standalone` vs. `Embed Word/WPS ▾`, `Save Folder ▾`, `Hide Highlights`, `中 / EN`, `Theme ▾`, `Feedback`, and `▲` (collapse top bar for extra reading room).
@@ -83,7 +83,7 @@ Click **`EN`** in the top-right bar to switch the entire workbench, tooltips, ru
    - Press **`Ctrl + Z`** for multi-step global undo (even undoing `Undo All`).
 5. Built-in **Win32 Job Object** protection automatically saves your work and cleanly terminates any FormatGuard-spawned Office instance on exit — **zero lingering zombie processes**.
 
-![Embedded Live Microsoft Word Workbench](../assets/screenshots/06_embedded_live_word_zh.png)
+![Embedded Live Microsoft Word Workbench](../assets/screenshots_en/en_06_embedded_live_word.png)
 
 ### Workflow D: Standalone Offline Mode (Zero Office Required)
 On machines without Microsoft Word or WPS installed, stay in **`Standalone`** mode to inspect, apply fixes, preview live revision balloons, and export lossless OOXML `.docx` deliverables directly.
@@ -94,7 +94,7 @@ On machines without Microsoft Word or WPS installed, stay in **`Standalone`** mo
 
 Even if a long report has hundreds of warnings and you only choose to fix 5 of them, click the green **`✓ Finish`** button at the bottom-right:
 
-![Finish Review Deliverable Selector](../assets/screenshots/03_finish_review_modal_zh.png)
+![Finish Review Deliverable Selector](../assets/screenshots_en/en_03_finish_review_modal.png)
 
 Select any combination of deliverables (your original file remains **100% untouched**):
 1. **✅ Highlighted Tracked Copy**: Automatically strips ALL unfixed 6-color review markers and keeps **ONLY** your approved changes marked with emerald highlights + native Word Track Changes redlines + explanatory Word comment balloons (*Before / After / Reason*).

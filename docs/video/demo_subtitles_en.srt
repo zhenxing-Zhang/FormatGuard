@@ -1,99 +1,123 @@
 1
-00:00:00,000 --> 00:00:09,494
+00:00:00,000 --> 00:00:09,860
 Tired of spending hours fixing inconsistent fonts, messy line spacing, and stray blank lines in a long Word or WPS report right before a deadline?
 
 2
-00:00:09,494 --> 00:00:22,630
-In this complete walkthrough, I will show you step by step how to use FormatGuard—a free, 100% offline Windows workbench that audits and repairs long documents locally without ever uploading your files.
+00:00:10,140 --> 00:00:18,470
+In this complete walkthrough, I will show you step by step how to use FormatGuard—a free, 100% offline Windows workbench.
 
 3
-00:00:23,180 --> 00:00:35,832
-Step one: download either the Windows 10 and 11 64-bit zip or the Windows 7 32-bit compatible zip from our GitHub Releases page, extract the entire folder, and double-click FormatGuard dot exe.
+00:00:18,750 --> 00:00:25,540
+It audits and repairs long documents right on your PC, without ever uploading a single byte to the cloud.
 
 4
-00:00:35,832 --> 00:00:45,140
-There is no Python to install and no account to sign in to. Once the workbench opens, you will see this clean drop zone ready for your report.
+00:00:26,170 --> 00:00:35,840
+Step one: download either the Windows 10 and 11 64-bit zip or the Windows 7 32-bit compatible zip from our GitHub Releases page.
 
 5
-00:00:45,690 --> 00:00:48,391
-Step two: choose your formatting standard.
+00:00:36,120 --> 00:00:44,160
+Extract the entire folder and double-click FormatGuard dot exe. There is no Python to install and no account to sign in to.
 
 6
-00:00:48,391 --> 00:01:10,190
-In the top bar, you can pick a built-in preset like Engineering Report, Chinese Thesis, Government Standard, or English Academic Report. Even better, click Templates to import your organization's official Word or WPS reference file, or simply paste plain-text formatting requirements—FormatGuard extracts the entire rule set automatically.
+00:00:44,440 --> 00:00:49,190
+Once the workbench opens, you will see this clean drop zone ready for your report.
 
 7
-00:01:10,740 --> 00:01:25,599
-Step three: open the Rule Card anytime to inspect or fine-tune every detail—from page margins and level-one to level-five headings, to Chinese and Latin fonts, exact half-point font sizes, line spacing, and three-line table borders.
+00:00:49,820 --> 00:00:59,280
+Step two: choose your formatting standard. In the top bar, pick a built-in preset like English Academic Report, Thesis, or Government Standard.
 
 8
-00:01:25,599 --> 00:01:35,270
-Every dropdown matches native Word options, and you can apply changes for this document only or save them permanently into your local template library.
+00:00:59,560 --> 00:01:06,780
+Even better, click Templates to import your organization's official Word or WPS reference document directly.
 
 9
-00:01:35,820 --> 00:01:44,186
-Step four: drag and drop any Word or WPS report—including legacy dot-doc and dot-wps files—straight into the workbench.
+00:01:07,060 --> 00:01:13,660
+Or simply paste plain-text formatting guidelines—FormatGuard extracts the entire rule set automatically.
 
 10
-00:01:44,186 --> 00:02:08,720
-Within seconds, FormatGuard scans six dimensions and highlights each issue using six clean semantic colors: blue for fonts and sizes, sky blue for headings, amber for paragraph spacing and blank lines, purple for equations, teal for tables, and rose for punctuation. Instead of red-washing entire paragraphs, only the exact offending span is marked.
+00:01:14,290 --> 00:01:22,980
+Step three: open the Rule Card anytime to inspect or fine-tune every detail—from page margins and level-one to level-five headings.
 
 11
-00:02:09,270 --> 00:02:11,452
-Step five: review and apply fixes.
+00:01:23,260 --> 00:01:32,210
+You can also adjust fonts, exact half-point sizes, line spacing, and three-line table borders—every dropdown matches native Word options.
 
 12
-00:02:11,452 --> 00:02:22,491
-In the right-hand Review Pane, Global view groups identical issues together so you can fix an entire category with one click, or expand details to inspect items one by one.
+00:01:32,490 --> 00:01:38,560
+Apply your adjustments for this document only, or save them permanently into your local template library.
 
 13
-00:02:22,491 --> 00:02:37,060
-Even on computers without Word or WPS installed, Standalone Mode immediately updates the live preview and displays native-style redline revision balloons on the margin, where every single edit can be rolled back with one click.
+00:01:39,190 --> 00:01:49,150
+Step four: drag and drop any Word or WPS report—including legacy dot-doc and dot-wps files—straight into the workbench.
 
 14
-00:02:37,610 --> 00:02:42,723
-Step six: for full visual confidence, click Embed Word or WPS in the top bar.
+00:01:49,430 --> 00:01:59,800
+Within seconds, FormatGuard scans six dimensions using six semantic colors: blue for fonts, sky for headings, and amber for spacing and blank lines.
 
 15
-00:02:42,723 --> 00:02:52,086
-FormatGuard embeds real Microsoft Word or WPS directly inside the left stage on an isolated working copy with native Track Changes turned on.
+00:02:00,080 --> 00:02:09,990
+Purple marks equations, teal marks tables, and rose marks punctuation. Instead of red-washing whole paragraphs, only the exact offending span is marked.
 
 16
-00:02:52,086 --> 00:03:06,430
-Every fix you click in the Review Pane appears inside real Word in roughly a quarter of a second—with emerald repaired bars, native redline markup, and optional side-by-side comparison against the read-only original.
+00:02:10,620 --> 00:02:20,700
+Step five: review and apply fixes. In the right-hand Review Pane, Global view groups identical issues so you can fix a whole category in one click.
 
 17
-00:03:06,980 --> 00:03:09,879
-Step seven: never worry about making a mistake.
+00:02:20,980 --> 00:02:25,710
+Or expand details and switch to Item view to inspect every change one by one.
 
 18
-00:03:09,879 --> 00:03:18,575
-You can undo an entire group with group rollback, revert any individual item, or press Control-Z on your keyboard for multi-step global undo.
+00:02:25,990 --> 00:02:35,930
+Even without Word or WPS installed, Standalone Mode updates the preview instantly with margin redline balloons where any edit can be reverted in one click.
 
 19
-00:03:18,575 --> 00:03:36,090
-Throughout the entire session, your original manuscript stays strictly read-only and is never overwritten. And when you close the app, a built-in Windows Job Object automatically saves your working copy and cleans up background Office processes so zero zombie windows are left behind.
+00:02:36,560 --> 00:02:42,920
+Step six: for full visual confidence, click Embed Word or WPS in the top bar.
 
 20
-00:03:36,640 --> 00:03:39,072
-Step eight: exporting your final files.
+00:02:43,200 --> 00:02:51,580
+FormatGuard embeds real Microsoft Word directly inside the left stage on an isolated working copy with native Track Changes turned on.
 
 21
-00:03:39,072 --> 00:04:08,510
-Suppose a report flags dozens of warnings, but you only want to fix four critical issues today. Just click the green Finish Review button. FormatGuard automatically strips every unfixed review color and lets you check which deliverables to save: a Highlighted Tracked Copy showing only your actual edits with emerald highlights, Word redlines, and Before-After-Reason comment balloons—and a Spotless Clean Final with zero shading and zero markup, ready to print or submit.
+00:02:51,860 --> 00:03:01,600
+Every fix you click appears inside real Word in roughly a quarter of a second—with emerald repaired bars, native redlines, and optional split-view comparison.
 
 22
-00:04:09,060 --> 00:04:11,333
-Step nine: customize your workspace.
+00:03:02,230 --> 00:03:11,950
+Step seven: never worry about making a mistake. Undo an entire group, revert any single item, or press Control-Z for multi-step global undo.
 
 23
-00:04:11,333 --> 00:04:34,760
-Click EN in the top-right corner to switch the entire interface, tooltips, and diagnostics into English, pick from four clean Metro themes, or collapse the Review Pane for extra reading room. If you ever spot an edge case, click Feedback to send a sanitized diagnostic note—never including your file paths or text—or export an offline text report on air-gapped computers.
+00:03:12,230 --> 00:03:18,710
+Throughout the entire session, your original manuscript stays strictly read-only and is never overwritten.
 
 24
-00:04:35,310 --> 00:04:41,179
-That is everything you need to go from a messy draft to a submission-ready report in minutes.
+00:03:18,990 --> 00:03:27,990
+When you close the app, a built-in Windows Job Object saves your work and cleans up background Office processes—leaving zero zombie windows behind.
 
 25
-00:04:41,179 --> 00:04:50,330
+00:03:28,620 --> 00:03:37,120
+Step eight: exporting your final files. Suppose a report flags dozens of warnings, but you only want to fix four critical issues today.
+
+26
+00:03:37,400 --> 00:03:49,520
+FormatGuard strips every unfixed review color and lets you export a Highlighted Tracked Copy—marking only your actual edits with emerald highlights, redlines, and Before-After-Reason comments.
+
+27
+00:03:49,800 --> 00:03:58,180
+At the same time, you can export a Spotless Clean Final with zero shading and zero markup—ready to print or submit immediately.
+
+28
+00:03:58,810 --> 00:04:09,900
+Step nine: customize your workspace. Switch effortlessly between English and Chinese in the top-right corner, choose from four clean Metro themes, or collapse the Review Pane.
+
+29
+00:04:10,180 --> 00:04:20,070
+If you ever spot an edge case, click Feedback to send a sanitized diagnostic note—never including your file paths or text—or export an offline text report.
+
+30
+00:04:20,700 --> 00:04:25,840
+That is everything you need to go from a messy draft to a submission-ready report in minutes.
+
+31
+00:04:26,120 --> 00:04:36,100
 Download FormatGuard for free from our GitHub Releases page today, verify the SHA-256 checksum, and stop wrestling with Word formatting for good.
