@@ -21,7 +21,7 @@
 
 ### 1.1 Choose Your Package (100% Identical Features)
 - **Windows 10 (1809+) / Windows 11 (64-bit)**: Download `格审_FormatGuard_Win10_Win11_x64.zip` (16.91 MB). Runs out of the box with zero runtime dependencies.
-- **Windows 7 SP1 (32-bit / 64-bit) & Legacy PCs**: Download `格审_FormatGuard_Win7_32位全兼容.zip` (13.59 MB). On a fresh Windows 7 SP1 machine, install once offline:
+- **Windows 7 SP1 (32-bit / 64-bit) & Legacy PCs**: Download `格审_FormatGuard_Win7_32位全兼容.zip` (13.60 MB). On a fresh Windows 7 SP1 machine, install once offline:
   1. **Microsoft Edge WebView2 Runtime v109 (x86 offline installer)**;
   2. If missing on older Win7 images: **Visual C++ 2015–2019 Redistributable (x86)** and **.NET Framework 4.7.2/4.8**.
 
@@ -110,8 +110,8 @@ Select any combination of deliverables (your original file remains **100% untouc
 | **Fonts & Sizes** | Separate CJK & Latin/digit font checks, `0.5 pt` size precision, automatic protection for formulas, citations & superscripts/subscripts |
 | **Headings & Zones** | Document title + L1–L5 heading rules, numbering continuity checks; automatically skips cover pages, TOC, references & sign-off zones |
 | **Paragraphs & Blank Lines** | Exact / At-Least / Multiple line spacing, first-line indent, alignment, Keep-with-Next, fake space-indent removal, physical blank-line removal with undo |
-| **Tables & Captions** | Header/body typography, three-line or grid borders, repeat header row across pages, prevent row splitting, auto-fit width, cell blank-line cleanup, caption numbering |
-| **Equations & Math** | Inline & display OMML equations (center+right tab stops & 3-col borderless tables), `Cambria Math` typography, fixed-spacing clipping alerts, `(1)` numbering consistency, 4-layer offline formula-image vs. real-figure classification |
+| **Tables & Captions** | Header/body typography, three-line or grid borders, repeat header row across pages, prevent row splitting, auto-fit width, cell blank-line cleanup, caption numbering (including spaceless CJK captions); **smart penetration of large form-container cells** (e.g., proposal/mid-term/grant forms) without corrupting outer form borders |
+| **Equations & Math** | Supports **Word/WPS native OMML**, **MathType / WPS OLE equations** (including **MathType `MACROBUTTON` auto-numbering** & **Word `#(1)` built-in numbering**), legacy **Word `{ EQ ... }` math fields** (CJK Ruby-safe), optional **missing-number alerts** for unnumbered display equations, center+right tab stops & borderless 3-col tables, fixed-spacing clipping alerts, and 4-layer offline formula-image vs. real-figure classification with manual gray-zone confirmation *(Note: MathType binary OLE objects are audited/repaired for outer alignment, spacing & numbering without modifying proprietary internal font sizes)* |
 | **Punctuation & Spacing** | Mixed half/full-width punctuation, mismatched brackets (protects `1)` lists, decimals & URLs), duplicate punctuation, stray spaces |
 
 ---
