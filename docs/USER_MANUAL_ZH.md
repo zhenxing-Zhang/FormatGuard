@@ -1,7 +1,7 @@
 # 格审 FormatGuard `v1.0.0` 完整使用手册（中文版）
 
 > **100% 纯离线桌面工作台 · 免装 Python · 原稿绝对只读不覆写 · 支持 Win7 32 位 ~ Win11 64 位**  
-> 英文手册见：[English User Manual](USER_MANUAL_EN.md) ｜ 返回主页：[README.md](../README.md)
+> 英文手册见：[English User Manual](USER_MANUAL_EN.md) ｜ 返回主页：[README_ZH.md](../README_ZH.md)
 
 ---
 
