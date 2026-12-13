@@ -65,7 +65,7 @@ Click **`EN`** in the top-right bar to switch the entire workbench, tooltips, ru
 ## 3. Four Core Workflows
 
 ### Workflow A: Start with a Built-in Preset (10 Seconds)
-1. Pick a built-in template from the top dropdown (e.g., **`English Academic / Technical Report`**, Chinese Thesis, Government Standard GB/T 9704, or Engineering Report).
+1. Pick a built-in template from the top dropdown (e.g., **`English Academic / Technical Report`**, Chinese Thesis, Official Document Standard GB/T 9704, or Engineering Report).
 2. Drag and drop your `.docx / .doc / .wps` file into the window. FormatGuard scans the entire report offline in seconds.
 
 ### Workflow B: Import Any Reference Template or Paste Text Rules
@@ -121,7 +121,7 @@ Select any combination of deliverables (your original file remains **100% untouc
 - **`Ctrl + Z`**: Multi-step global undo stack.
 - **`中 / EN`**: Instant bilingual switch across all UI controls, tooltips, and audit diagnostics.
 - **`Theme ▾`**: 4 serious, clutter-free Metro themes (Microsoft Blue, Soft Sage Green, Minimal Light, Nokia Dark).
-- **`Feedback`**: Built-in dialog with sanitized diagnostics (OS version, architecture, Office status — **never includes file paths or document text**). Supports one-click email submission on online PCs, or one-click Copy / Export `.txt` on air-gapped machines.
+- **`Feedback`**: Built-in dialog with sanitized diagnostics (OS version, architecture, Office status — **never includes file paths or document text**). Supports one-click email submission on online PCs, or one-click Copy / Export `.txt` on offline machines.
 
 ---
 
@@ -129,7 +129,7 @@ Select any combination of deliverables (your original file remains **100% untouc
 
 1. **Will FormatGuard ever overwrite my original report?**  
    **No.** Originals are opened strictly read-only. Every working copy and final deliverable is written to a new file.
-2. **Is it safe for confidential or air-gapped environments?**  
+2. **Is it safe for privacy-sensitive or offline environments?**  
    **Yes.** All parsing, auditing, and XML repair execute 100% locally with zero telemetry or cloud APIs.
 3. **Where are my saved templates and preferences stored?**  
    In `%LOCALAPPDATA%\FormatGuard\`. Upgrading to a newer release folder preserves your saved templates and settings automatically.

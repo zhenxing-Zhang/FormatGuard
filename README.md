@@ -4,17 +4,19 @@
 
 # 格审 FormatGuard
 
-**100% 纯离线 Word / WPS 长报告模板格式审查、内嵌实时修订与无损修复工作台**
+**100% 纯离线本地运行 Word / WPS 长报告格式审查、内嵌实时修订与无损修复工作台**
 
-*100% Pure-Offline Word / WPS Document Format Auditor, Live Embedded Track-Changes & Lossless Repair Workbench*
+*100% Pure-Offline, Local-Only Word / WPS Document Format Auditor, Live Embedded Track-Changes & Lossless Repair Workbench*
 
-**版本：`v1.0.0`** · **免装 Python** · **零联网零上传（涉密/内网可用）** · **原稿绝对只读** · **Win7 32 位 ~ Win11 64 位全兼容**
+**版本：`v1.0.0`** · **纯离线零上传（不依赖云端/AI）** · **免装 Python（解压即用）** · **原稿绝对只读** · **Win7 32 位 ~ Win11 64 位全兼容**
 
 📖 **[中文完整使用手册](docs/USER_MANUAL_ZH.md)** ｜ 📘 **[English User Manual](docs/USER_MANUAL_EN.md)** ｜ 🎬 **[全流程英文口语/中文翻译教程脚本与字幕](docs/video/VIDEO_SCRIPT_BILINGUAL.md)** ｜ ⬇️ **[前往 Releases 下载](../../releases/latest)** ｜ 📜 **[许可协议 LICENSE](LICENSE.txt)**
 
 </div>
 
 ---
+
+> **设计初衷**：日常大量长篇报告、学位论文与技术文档往往不便上传至云端或在线工具，许多办公电脑也长期处于离线或仅本地网络环境。**格审 FormatGuard** 全程基于**本地确定性规则引擎**运行——无需联网、不依赖云端或在线 AI、绝不篡改正文文字，解压双击即可使用，在充分保护文档隐私的前提下高效完成格式体检、内嵌实时修订与定稿交付。
 
 > **发布声明**：本仓库为 **格审 FormatGuard** 的官方安装包发布、图文使用手册与问题反馈专页（**仅发布免安装可执行程序，不公开源代码**）。软件免费供个人、高校科研、教学及日常办公使用，具体条款见 [LICENSE.txt](LICENSE.txt) 与 [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt)。
 
@@ -74,7 +76,7 @@
 ## 三、30 秒上手使用方式
 
 1. **完整解压运行**：将下载的 `.zip` 解压至任意目录（如 `D:\FormatGuard\`），双击 **`格审_FormatGuard.exe`** 启动（也可双击 **`创建桌面快捷方式.vbs`** 生成桌面图标）。
-2. **选定或导入规范**：直接选用内置预设（科研进展报告 / GB/T 9704 党政公文 / 高校学位论文 / 英文技术报告），或点 **`模板 ▾`** 导入单位 `.docx/.dotx/.doc/.wps` 范文 / 粘贴文字格式要求自动提取规则卡。
+2. **选定或导入规范**：直接选用内置预设（科研进展报告 / GB/T 9704 公文国标 / 高校学位论文 / 英文技术报告），或点 **`模板 ▾`** 导入单位 `.docx/.dotx/.doc/.wps` 范文 / 粘贴文字格式要求自动提取规则卡。
 3. **拖入报告实时审修**：拖入待审长报告（支持 `.docx/.doc/.wps`）即刻 6 色精准标错；点顶栏 **`内嵌 Word/WPS ▾`** 可直接把真实 Word/WPS 嵌进工作台左侧实时划出原生红线修订，支持 **按组撤回、单条撤回、全局 `Ctrl+Z` 多步撤销**。
 4. **一键双成品交付**：点右下角 **`✓ 审查完毕`**，自由勾选输出**「已修标亮修订版」**（自动清光未修处底纹，仅对已修处保留翠绿标亮 + 原生修订红线 + 修改原因批注）与**「干净终稿」**（0 底纹 0 修订 0 批注，直接提交打印），**原稿 100% 零改动**。
 
@@ -84,7 +86,7 @@
 
 ## 四、核心亮点
 
-- **100% 纯离线零上传**：绝不调用任何在线 AI、绝不上传文档、绝无遥测追踪，涉密内网与普通办公机均可安心使用。
+- **100% 纯离线零上传**：完全本地运行，不调用云端服务、不上传任何文档、无遥测追踪，离线电脑与日常办公机均可安心保护文档隐私。
 - **真实 Word / WPS 内嵌联动 + 底层零僵尸进程**：内嵌模式单条修订 ~260ms 极速生效；内置 **Win32 Job Object** 进程守护，退出软件自动保存并彻底回收后台 Office 实例，不留隐藏残留、不拖慢电脑。
 - **六大维度精准体检**：严格区分 `仿宋_GB2312` vs `仿宋`、0.5 pt 字号、1~5 级多级标题、行距与伪缩进、**正文与表格单元格多余空行物理清除**、三线表与跨页属性、**大表格表单容器穿透识别**（开题/中期/基金申报表不漏审）、**Word/WPS 原生 OMML + MathType（含 `MACROBUTTON` 自动编号）+ Word `#(1)` + 老式 `{ EQ ... }` 域公式 + 独立公式缺号提醒**、四层纯离线「公式图片 vs 真插图」判别与中英标点检查。
 - **中英双语 & 4 套严肃简洁主题**：一键 `中 / EN` 切换，内置微软蓝昼 / 豆沙绿护眼 / 极简白灰 / 诺基亚暗夜 4 套主题，右侧「审查窗格」可自由拖拽宽度与一键折叠。
@@ -102,7 +104,7 @@
 
 ## English Overview
 
-**FormatGuard (`格审`) v1.0.0** is a **100% pure-offline, zero-Python-required Windows desktop workbench** for template-based Word/WPS report format auditing, live embedded Track Changes review, multi-step `Ctrl+Z` undo, and lossless OOXML repair.
+**FormatGuard (`格审`) v1.0.0** is a **100% pure-offline, local-only, zero-Python-required Windows desktop workbench** for privacy-first Word/WPS document format auditing, live embedded Track Changes review, multi-step `Ctrl+Z` undo, and lossless OOXML repair. Powered purely by a deterministic local rule engine (no cloud uploads, no AI hallucinations, zero text tampering), it runs straight from an extracted folder across **Windows 7 (32-bit)** to **Windows 11 (64-bit)**.
 
 - **Key Features**: 6-color precision issue highlights, live embedded Microsoft Word & WPS Track Changes (~260ms response, zero zombie Office processes via Win32 Job Object), built-in & imported template rule cards, flexible 3-checkbox **Finish Review** deliverables (*Highlighted Tracked Copy* + *Spotless Clean Final* with originals strictly read-only), and instant **CN / EN bilingual UI**.
 - **Downloads**: Both **Windows 10/11 (x64)** and **Windows 7 SP1 (32-bit x86)** builds are available on [Releases](../../releases/latest) with verified [SHA256SUMS.txt](SHA256SUMS.txt).
