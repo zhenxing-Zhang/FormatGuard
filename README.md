@@ -4,25 +4,61 @@
 
 # 格审 FormatGuard
 
-**100% 纯离线 Word / WPS 长报告模板格式审查、双屏实时修订与无损修复工作台**
+**100% 纯离线 Word / WPS 长报告模板格式审查、内嵌实时修订与无损修复工作台**
 
-*Pure-Offline Word / WPS Document Format Auditor, Dual-Pane Live Track-Changes & Lossless Repair Workbench*
+*100% Pure-Offline Word / WPS Document Format Auditor, Live Embedded Track-Changes & Lossless Repair Workbench*
 
-**版本：`v1.0.0`** · **免装 Python** · **零联网零上传（涉密/内网可用）** · **原稿绝对只读不覆写** · **支持 Win7 32 位 ~ Win11 64 位**
+**版本：`v1.0.0`** · **免装 Python** · **零联网零上传（涉密/内网可用）** · **原稿绝对只读** · **Win7 32 位 ~ Win11 64 位全兼容**
+
+📖 **[中文完整使用手册](docs/USER_MANUAL_ZH.md)** ｜ 📘 **[English User Manual](docs/USER_MANUAL_EN.md)** ｜ 🎬 **[全流程英文口语/中文翻译教程脚本与字幕](docs/video/VIDEO_SCRIPT_BILINGUAL.md)** ｜ ⬇️ **[前往 Releases 下载](../../releases/latest)** ｜ 📜 **[许可协议 LICENSE](LICENSE.txt)**
 
 </div>
 
 ---
 
-> **发布说明**：本仓库为 **格审 FormatGuard** 的官方安装包发布与问题反馈专页（**仅发布免安装可执行程序，不公开源代码**）。软件免费供个人、科研、教学及日常办公使用，具体条款见 [LICENSE.txt](LICENSE.txt) 与 [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt)。
+> **发布声明**：本仓库为 **格审 FormatGuard** 的官方安装包发布、图文使用手册与问题反馈专页（**仅发布免安装可执行程序，不公开源代码**）。软件免费供个人、高校科研、教学及日常办公使用，具体条款见 [LICENSE.txt](LICENSE.txt) 与 [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt)。
 
 ---
 
-## 一、快速下载（`v1.0.0`）
+## 一、动态预览与完整实操演示视频
 
-请根据电脑操作系统任选对应版本（**两版功能 100% 一致，均免装 Python、解压即用**）：
+<div align="center">
 
-| 版本 | 适用系统 | 体积 | 校验码（SHA-256） | 下载入口 |
+![格审 FormatGuard 全流程动态演示](assets/demo_preview.gif)
+
+🎬 **完整 04:51 带英文口语配音 + 中英双语硬字幕 1080p 教程视频**：请在 **[Releases 页面](../../releases/latest)** 下载观看 `FormatGuard_Demo_Tutorial_1080p_Bilingual.mp4`（10.82 MB）  
+📄 配套双语分镜脚本与 `.srt` 字幕：[VIDEO_SCRIPT_BILINGUAL.md](docs/video/VIDEO_SCRIPT_BILINGUAL.md) ｜ [双语字幕](docs/video/demo_subtitles_bilingual.srt) ｜ [EN CC](docs/video/demo_subtitles_en.srt) ｜ [中文 CC](docs/video/demo_subtitles_zh.srt)
+
+</div>
+
+### 实机高清截图（零修饰真实画面，全套采用虚构示范报告）
+
+> 以下全部界面截图均基于**纯虚构脱敏示范报告**实机抓取，中英界面一键切换：
+
+| 中文主工作台 · 6 色精准标错与分组批修 | 内嵌真实 Microsoft Word 实时修订（~260ms 响应） |
+| :---: | :---: |
+| ![中文主工作台全局审查](assets/screenshots/01_workbench_global_zh.png) | ![内嵌真实Microsoft Word实时修订](assets/screenshots/06_embedded_live_word_zh.png) |
+
+| 「✓ 审查完毕」多版本灵活交付（清光未修花底纹） | 纯英文国际版工作台（`EN` 一键切换） |
+| :---: | :---: |
+| ![审查完毕三选一交付弹窗](assets/screenshots/03_finish_review_modal_zh.png) | ![纯英文国际版工作台](assets/screenshots/05_workbench_en.png) |
+
+<details>
+<summary>点击展开更多截图：非内嵌红线修订气球视图 &amp; 轻量模板规则卡</summary>
+
+| 非内嵌模式 · 实时红线修订气球与单条撤回 | 轻量规则卡 · 严格对齐 Word 选项微调 |
+| :---: | :---: |
+| ![非内嵌模式实时审修](assets/screenshots/02_workbench_detail_repaired_zh.png) | ![轻量模板规则卡](assets/screenshots/04_rule_card_zh.png) |
+
+</details>
+
+---
+
+## 二、快速下载（`v1.0.0` 一码双包）
+
+两版功能 **100% 一致**，均免装 Python、解压即用：
+
+| 版本 | 适用操作系统 | 体积 | 文件校验码（SHA-256） | 下载入口 |
 | :--- | :--- | :---: | :--- | :--- |
 | **Win10 / Win11 64 位原生版** | Windows 10（1809+）/ Windows 11 64 位 | 16.91 MB | `E7224C7FCBE48A5869B726516C83AE0351E25B10F4FED8A550545D05A19763BF` | [Releases 页面下载](../../releases/latest) |
 | **Win7 32 位全兼容版** | **Windows 7 SP1（32/64 位）**、Win8、Win10、Win11 全通吃 | 13.59 MB | `1822DD377B0E4A182E548D024A1342B76D7B71C6DDAED3D4B3DF9EBEDB6D349F` | [Releases 页面下载](../../releases/latest) |
@@ -31,82 +67,43 @@
 > ```powershell
 > Get-FileHash .\格审_FormatGuard_Win10_Win11_x64.zip -Algorithm SHA256
 > ```
-> 核对输出值与上方表格及 [SHA256SUMS.txt](SHA256SUMS.txt) 一致即可放心使用。
+> 核对结果与上表及 [SHA256SUMS.txt](SHA256SUMS.txt) 完全一致即可放心运行。
 
 ---
 
-## 二、核心亮点
+## 三、30 秒上手使用方式
 
-1. **100% 纯离线 · 零联网 · 原稿零破坏**
-   - 核心审查与修复模块不调用任何在线 AI、不连接外部服务器、不收集任何遥测数据，适用于科研院所、高校课题组、涉密内网及日常办公电脑。
-   - **「✓ 审查完毕」三选一灵活交付**：审阅时可用彩色底纹辅助定位；哪怕上千处告警只改其中几处，点击「✓ 审查完毕」即可自由勾选保留**「已修标亮修订版」**（自动清除未修处花底色，仅保留已修处翠绿标亮 + Word 原生红线修订 + 修改前/已修为/原因批注气球）、**「干净终稿」**（0 底纹 0 修订 0 批注，直接上交打印）与**「实时修订副本」**，原稿全程只读零改动。
+1. **完整解压运行**：将下载的 `.zip` 解压至任意目录（如 `D:\FormatGuard\`），双击 **`格审_FormatGuard.exe`** 启动（也可双击 **`创建桌面快捷方式.vbs`** 生成桌面图标）。
+2. **选定或导入规范**：直接选用内置预设（科研进展报告 / GB/T 9704 党政公文 / 高校学位论文 / 英文技术报告），或点 **`模板 ▾`** 导入单位 `.docx/.dotx/.doc/.wps` 范文 / 粘贴文字格式要求自动提取规则卡。
+3. **拖入报告实时审修**：拖入待审长报告（支持 `.docx/.doc/.wps`）即刻 6 色精准标错；点顶栏 **`内嵌 Word/WPS ▾`** 可直接把真实 Word/WPS 嵌进工作台左侧实时划出原生红线修订，支持 **按组撤回、单条撤回、全局 `Ctrl+Z` 多步撤销**。
+4. **一键双成品交付**：点右下角 **`✓ 审查完毕`**，自由勾选输出**「已修标亮修订版」**（自动清光未修处底纹，仅对已修处保留翠绿标亮 + 原生修订红线 + 修改原因批注）与**「干净终稿」**（0 底纹 0 修订 0 批注，直接提交打印），**原稿 100% 零改动**。
 
-2. **真实 Word / WPS 双屏内嵌实时修订（毫秒级响应 & 零僵尸进程）**
-   - **内嵌模式**：直接把本机 Microsoft Word 或 WPS 窗口嵌进工作台左侧（支持单屏修订 / 原稿 / 双屏对照），点击右侧审查窗格即在 Word/WPS 中实时标定焦点并划出原生红线修订，支持 **按组撤回、单条撤回、全局 `Ctrl+Z` 多步撤销**。
-   - **底层进程零残留**：内置 Win32 Job Object 进程守护，退出软件或退出内嵌时自动安全保存并彻底回收后台 Office 实例，不留僵尸进程、不拖慢电脑。
-   - **非内嵌模式**：电脑未装 Word/WPS 时，仍可通过内置离线高保真引擎完成 `.docx` 审查与无损修复导出。
-
-3. **六大维度高精度格式审查 + 无损 XML 修复**
-   - **字体与字号**：严格区分 `仿宋_GB2312` 与 `仿宋`、`楷体_GB2312` 与 `楷体`，精确到 `0.5 pt` 识别小四/五号/11pt 混用，自动保护公式与上下标引用（如 `[1]`）。
-   - **段落与空行**：行距（固定值/最小值/多倍）、首行缩进、空格凑缩进、对齐方式、与下段同页；全面清查**表格单元格开头/段间/末尾多余空行**与**正文单行/连续多余空回车**，支持物理消除与原地撤回。
-   - **多级标题与目录保护**：支持文档总标题 + 1~5 级标题规范与编号断号/跳级检查，自动豁免封面、目录、参考文献与落款区。
-   - **表格与图表规范**：表头/表格正文排版、跨页重复表头、禁止跨页断行、超宽适配、三线表/网格框线、图题/表题位置与连续编号。
-   - **公式格式与纯离线四层“公式图片 vs 插图”识别**：支持行内与独立公式（居中+右对齐制表位 & 无框 2/3 列公式表）、`Cambria Math` 数学字体与字号、括号样式 `(1)`/`（1）` 与编号连续性；纯离线算法区分公式截图与正常插图，灰区图片自动给人工一键确认，绝不误改。
-   - **标点与空格**：中文语境混用英文半角标点、中英文混配括号（自动保护 `1)` 列表与小数/网址/文献引用）、重复标点、中文日期多余空格（如 `2026年 11月`）。
-
-4. **多来源模板规范库**
-   - 内置常用科研进展报告、党政公文（GB/T 9704）、高校学位论文、英文技术报告模板；
-   - 支持直接导入单位 `.docx / .dotx / .doc / .wps` 范文，或直接粘贴纯文字格式要求一键提取规范卡，并可轻量查看/微调规则卡与永久保存至本地模板库。
-
-5. **清爽 Word 级极简界面 · 中英双语 · 4 套经典主题**
-   - 一键切换中/英文界面（含悬停说明与审查卡片同步翻译），内置「微软蓝昼 / 诺基亚暗夜 / 豆沙绿护眼 / 极简白灰」4 套严肃简洁主题，右侧「审查窗格」支持自由拖拽宽度与一键折叠收起。
+👉 详细步骤、Win7 老机离线组件清单及 6 色语义图解请查阅 **[中文完整使用手册](docs/USER_MANUAL_ZH.md)**。
 
 ---
 
-## 三、安装方法与系统要求
+## 四、核心亮点
 
-### 1. 使用步骤（30 秒上手）
-1. 将下载的 `.zip` **完整解压**到任意目录（例如 `D:\FormatGuard\`）；
-2. 双击目录内的 **`格审_FormatGuard.exe`** 即可打开；
-3. 如需桌面图标，双击同目录下的 **`创建桌面快捷方式.vbs`** 即可生成绿盾 `G` 桌面快捷方式。
-   > ⚠️ 请勿将 `格审_FormatGuard.exe` 单独剪贴或拖到桌面（它必须与同目录下的 `_internal` 文件夹在一起）。
-
-### 2. 系统与配套软件要求
-- **Win10 / Win11 64 位电脑**：开箱即用，无需安装 Python 或任何运行库。
-- **Win7（32 位 / 64 位）老电脑首次运行**（装过一次后永久离线使用）：
-  1. 系统需已安装 **Windows 7 SP1**；
-  2. 需离线安装微软官方界面组件：**Microsoft Edge WebView2 Runtime v109（x86 离线版）**；
-  3. 如老系统缺基础运行库，补装微软官方 **Visual C++ 2015–2019 Redistributable (x86)** 与 **.NET Framework 4.7.2 / 4.8 离线安装包**。
-  *(若缺少组件，程序启动时会弹出中文提示窗口明确告知缺少哪一项。)*
-- **关于 Word / WPS**：
-  - 处理 `.docx` 的非内嵌审修与导出**不依赖 Word/WPS**；
-  - 开启**双屏内嵌实时修订**及打开旧版 `.doc/.wps`，需本机已安装桌面版 **Microsoft Office（2016/2019/2021/365）** 或 **WPS Office 桌面版**（32 位版格审同样可正常控制 32 位和 64 位 Office/WPS）。
-- **关于公文专用字体**：若报告模板要求 `仿宋_GB2312`、`楷体_GB2312`、`方正小标宋简体` 等，请确保目标电脑 `C:\Windows\Fonts` 已安装相应字体。
+- **100% 纯离线零上传**：绝不调用任何在线 AI、绝不上传文档、绝无遥测追踪，涉密内网与普通办公机均可安心使用。
+- **真实 Word / WPS 内嵌联动 + 底层零僵尸进程**：内嵌模式单条修订 ~260ms 极速生效；内置 **Win32 Job Object** 进程守护，退出软件自动保存并彻底回收后台 Office 实例，不留隐藏残留、不拖慢电脑。
+- **六大维度精准体检**：严格区分 `仿宋_GB2312` vs `仿宋`、0.5 pt 字号、1~5 级多级标题、行距与伪缩进、**正文与表格单元格多余空行物理清除**、三线表与跨页属性、独立/行内公式与四层纯离线「公式图片 vs 插图」识别、中英标点与日期空格。
+- **中英双语 & 4 套严肃简洁主题**：一键 `中 / EN` 切换，内置微软蓝昼 / 豆沙绿护眼 / 极简白灰 / 诺基亚暗夜 4 套主题，右侧「审查窗格」可自由拖拽宽度与一键折叠。
 
 ---
 
-## 四、常见问题（FAQ）
+## 五、常见问题速答
 
-- **Q：Windows 弹出蓝色“Windows 已保护你的电脑”或杀毒软件提醒怎么办？**
-  > 本软件为个人原创纯离线免费工具，暂未购置昂贵的商业代码签名证书，部分系统或杀软对未签名新程序会弹出常规提醒。请先通过上方 SHA-256 校验码确认安装包来自本官方发布页，在蓝屏提示中点击**「更多信息」→「仍要运行」**即可；也可在拔网线/断网环境下运行验证其纯离线特性。
-
-- **Q：软件会改动我的原始报告，或者把涉密文件传上网吗？**
-  > **绝不会。** 核心审查与修复 100% 本地离线执行，且全程只读打开原稿，所有修复均另存为新副本。
-
-- **Q：我保存的模板和主题设置存在哪里？升级软件会丢吗？**
-  > 存储在 `%LOCALAPPDATA%\FormatGuard\`，升级覆盖程序目录不会丢失您已保存的模板与偏好。
+- **Windows 弹出蓝色“Windows 已保护你的电脑”怎么办？**  
+  本工具为个人纯离线免费软件，暂未购置商业代码签名证书。核对上方 SHA-256 一致后，在蓝屏弹窗点**「更多信息」→「仍要运行」**即可（可断网验证零联网）。
+- **如何提交 Bug 或改进建议？**  
+  点击软件右上角 **`反馈 / Feedback`**（联网可一键直达开发者邮箱，断网可复制或导出 `.txt`；诊断信息严格脱敏，不含任何文件路径或正文），或直接在本仓库 [Issues](../../issues) 留言。
 
 ---
 
-## 五、问题反馈与建议
+## English Overview
 
-程序顶栏已内置**「反馈 / Feedback」按钮**：
-- **联网电脑**：填写问题描述（可选填您的邮箱/联系方式以便回复）后点击**「一键发送至开发者邮箱」**即可送达；自动附带的脱敏诊断信息仅含系统版本、架构、Word/WPS 状态与问题统计，**绝不包含任何文档路径或正文内容**；
-- **断网 / 涉密内网电脑**：一键**「复制内容」**或**「导出 `.txt` 反馈单」**，也可直接在本仓库 [Issues](../../issues) 留言；
-- 如需提供复现样本 `.docx`，**请务必先删除涉密、隐私及敏感正文内容！**
+**FormatGuard (`格审`) v1.0.0** is a **100% pure-offline, zero-Python-required Windows desktop workbench** for template-based Word/WPS report format auditing, live embedded Track Changes review, multi-step `Ctrl+Z` undo, and lossless OOXML repair.
 
----
-
-## English Summary
-
-**FormatGuard (`格审`) v1.0.0** is a **100% pure-offline, zero-Python-required Windows desktop workbench** for template-based Word/WPS report format auditing, live dual-pane Track Changes review, multi-step `Ctrl+Z` undo, and lossless OOXML repair. Both **Windows 10/11 (x64)** and **Windows 7 SP1 (32-bit x86)** builds are provided as closed-source Freeware under [LICENSE.txt](LICENSE.txt) (binary distribution only; source code is closed).
+- **Key Features**: 6-color precision issue highlights, live embedded Microsoft Word & WPS Track Changes (~260ms response, zero zombie Office processes via Win32 Job Object), built-in & imported template rule cards, flexible 3-checkbox **Finish Review** deliverables (*Highlighted Tracked Copy* + *Spotless Clean Final* with originals strictly read-only), and instant **CN / EN bilingual UI**.
+- **Downloads**: Both **Windows 10/11 (x64)** and **Windows 7 SP1 (32-bit x86)** builds are available on [Releases](../../releases/latest) with verified [SHA256SUMS.txt](SHA256SUMS.txt).
+- **Documentation**: Read the full **[English User Manual](docs/USER_MANUAL_EN.md)**. Provided as closed-source Freeware under [LICENSE.txt](LICENSE.txt) and [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt) (binary distribution only; source code is closed).
