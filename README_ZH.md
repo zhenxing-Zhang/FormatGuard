@@ -28,7 +28,7 @@
 
 ![格审 FormatGuard 全流程动态演示](assets/demo_preview.gif)
 
-🎬 **最新 `v1.1.0` 全 24 章 1080p 中英双语详细使用教程（内嵌 24 个原生章节书签 + 底部中英双语精准字幕 + 离线目录跳转播放页）**：请在 **[Releases 页面](../../releases/latest)** 下载 `FormatGuard_v1.1.0_Detailed_Tutorial_1080p_Bilingual.mp4` 及配套 `FormatGuard_v1.1.0_Tutorial_Player_Bilingual.html`  
+🎬 **最新 `v1.1.0` 完整 `27:08` 全 24 章 1080p 精讲教程（自然英文口语配音 + 全英文实机界面 + 中英双语精准字幕 + 24 组原生章节书签 + 离线双语目录跳转播放页，`83.17 MB`）**：请在 **[Releases 页面](../../releases/latest)** 下载 `FormatGuard_v1.1.0_Detailed_Tutorial_1080p_Bilingual.mp4` 及配套 `FormatGuard_v1.1.0_Tutorial_Player_Bilingual.html`  
 🎬 **快速上手 `04:37` 双语精简演示**：`FormatGuard_Demo_Tutorial_1080p_Bilingual.mp4`（[配套脚本与字幕](docs/video/VIDEO_SCRIPT_BILINGUAL.md)）
 
 </div>

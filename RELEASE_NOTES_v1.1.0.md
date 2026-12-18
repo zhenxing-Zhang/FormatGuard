@@ -48,7 +48,7 @@
 | :--- | :--- | :---: | :--- |
 | **`FormatGuard_Win10_Win11_x64.zip`** | Windows 10 (1809+) / Windows 11 64-bit Portable (19 native C `.pyd`) | **26.46 MB** | `AE51DCE8976DB34A61675D800B0D91FDA0FB8FA346F9969568F98D99D47F6FE1` |
 | **`FormatGuard_Win7_32.zip`** | Windows 7 SP1 (32/64-bit) – Win11 Zero-Patch 3-Tier Universal (19 native C `.pyd`) | **19.54 MB** | `799D48FBEE9E07C9C472B5F60E231BE1823EE86158C652D651994CDE752F91FC` |
-| **`FormatGuard_v1.1.0_Detailed_Tutorial_1080p_Bilingual.mp4`** | Full 24-Chapter 1080p Bilingual Detailed Walkthrough (`11:56`, Native MP4 Chapters + Dual ZH/EN Subtitles) | **37.09 MB** | — |
+| **`FormatGuard_v1.1.0_Detailed_Tutorial_1080p_Bilingual.mp4`** | Full `27:08` 24-Chapter 1080p Walkthrough (**Spoken English Voiceover + Pure EN UI + Dual EN/ZH Subtitles + 24 Native MP4 Chapters**) | **83.17 MB** | — |
 | **`FormatGuard_v1.1.0_Tutorial_Player_Bilingual.html`** | Offline Clickable 24-Chapter Bilingual Indexed Video Player (Place beside the MP4) | 7 KB | — |
-| **`FormatGuard_v1.1.0_Detailed_Tutorial_1080p_Bilingual.srt`** | Exact Beat-Synced Dual ZH/EN Subtitles (51 cues) | 12 KB | — |
+| **`FormatGuard_v1.1.0_Detailed_Tutorial_1080p_Bilingual.srt`** | Exact Beat-Synced Dual EN/ZH Subtitles (182 cues) | 38 KB | — |
 | **`SHA256SUMS.txt`** | Checksum manifest for archive verification | 188 B | — |

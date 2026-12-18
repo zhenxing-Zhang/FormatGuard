@@ -29,8 +29,8 @@
 
 ![FormatGuard Animated Workflow Preview](assets/demo_preview.gif)
 
-🎬 **NEW `v1.1.0` Full 24-Chapter 1080p Bilingual Detailed Tutorial (Native MP4 Chapters + Dual ZH/EN Subtitles + Offline Click-to-Jump HTML Player)**: Download `FormatGuard_v1.1.0_Detailed_Tutorial_1080p_Bilingual.mp4` + `FormatGuard_v1.1.0_Tutorial_Player_Bilingual.html` from **[Releases](../../releases/latest)**  
-🎬 **Quick `04:37` English Walkthrough**: `FormatGuard_Demo_Tutorial_1080p_Bilingual.mp4` ([Script & SRT](docs/video/VIDEO_SCRIPT_BILINGUAL.md))
+🎬 **NEW `v1.1.0` Full `27:08` 24-Chapter 1080p Detailed Walkthrough (Natural Spoken English Voiceover + Pure English UI + Dual EN/ZH Subtitles + 24 Native MP4 Chapters + Offline Click-to-Jump HTML Player, `83.17 MB`)**: Download `FormatGuard_v1.1.0_Detailed_Tutorial_1080p_Bilingual.mp4` + `FormatGuard_v1.1.0_Tutorial_Player_Bilingual.html` from **[Releases](../../releases/latest)**  
+🎬 **Quick `04:37` Overview**: `FormatGuard_Demo_Tutorial_1080p_Bilingual.mp4` ([Script & SRT](docs/video/VIDEO_SCRIPT_BILINGUAL.md))
 
 </div>
 
