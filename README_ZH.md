@@ -8,9 +8,9 @@
 
 ### 🌐 **[English](README.md)** ｜ **简体中文**
 
-**版本：`v1.0.0`** · **[格盾工具架 GuardShelf](https://zhenxing-zhang.github.io/) 旗舰 #01** · **纯离线零上传 · 直接改 XML 零 AI 幻觉** · **免装 Python** · **Win7 32 位 ~ Win11 64 位全兼容**
+**版本：`v1.1.0`** · **[格盾工具架 GuardShelf](https://zhenxing-zhang.github.io/) 旗舰 #01** · **纯离线零上传 · 直接改 XML 零 AI 幻觉** · **万页级流畅审修** · **Win7 32 位 ~ Win11 64 位全兼容**
 
-🌐 **[格盾工具架官网 (`GuardShelf`)](https://zhenxing-zhang.github.io/)** ｜ 📖 **[中文完整使用手册](docs/USER_MANUAL_ZH.md)** ｜ 📘 **[English User Manual](docs/USER_MANUAL_EN.md)** ｜ 🎬 **[全流程英文口语/中文翻译教程脚本与字幕](docs/video/VIDEO_SCRIPT_BILINGUAL.md)** ｜ ⬇️ **[前往 Releases 下载](../../releases/latest)** ｜ 📜 **[许可协议 LICENSE](LICENSE.txt)**
+🏪 **[微软应用商店免费一键装](https://apps.microsoft.com/detail/9NTL1MQ8FVW0)** ｜ 🌐 **[格盾工具架官网 (`GuardShelf`)](https://zhenxing-zhang.github.io/)** ｜ 📖 **[中文完整使用手册](docs/USER_MANUAL_ZH.md)** ｜ 📘 **[English User Manual](docs/USER_MANUAL_EN.md)** ｜ ⬇️ **[前往 Releases 下载绿色包](../../releases/latest)** ｜ 📜 **[许可协议 LICENSE](LICENSE.txt)**
 
 </div>
 
@@ -28,8 +28,8 @@
 
 ![格审 FormatGuard 全流程动态演示](assets/demo_preview.gif)
 
-🎬 **完整 `04:37` 全英文界面与 Word 实操演示视频（自然英文口语配音 + 底部中英双语硬字幕，1080p · 8.40 MB）**：请在 **[Releases 页面](../../releases/latest)** 下载观看 `FormatGuard_Demo_Tutorial_1080p_Bilingual.mp4`  
-📄 配套双语分镜脚本与 `.srt` 字幕：[VIDEO_SCRIPT_BILINGUAL.md](docs/video/VIDEO_SCRIPT_BILINGUAL.md) ｜ [双语字幕](docs/video/demo_subtitles_bilingual.srt) ｜ [EN CC](docs/video/demo_subtitles_en.srt) ｜ [中文 CC](docs/video/demo_subtitles_zh.srt)
+🎬 **最新 `v1.1.0` 全 24 章 1080p 中英双语详细使用教程（内嵌 24 个原生章节书签 + 底部中英双语精准字幕 + 离线目录跳转播放页）**：请在 **[Releases 页面](../../releases/latest)** 下载 `FormatGuard_v1.1.0_Detailed_Tutorial_1080p_Bilingual.mp4` 及配套 `FormatGuard_v1.1.0_Tutorial_Player_Bilingual.html`  
+🎬 **快速上手 `04:37` 双语精简演示**：`FormatGuard_Demo_Tutorial_1080p_Bilingual.mp4`（[配套脚本与字幕](docs/video/VIDEO_SCRIPT_BILINGUAL.md)）
 
 </div>
 
@@ -56,14 +56,16 @@
 
 ---
 
-## 二、快速下载（`v1.0.0` 一码双包）
+## 二、快速下载（`v1.1.0` 微软商店官方版 & 绿色一码双包）
 
-两版功能 **100% 一致**，均免装 Python、解压即用：
+- **Win10 / Win11 首选（微软官方签名，免费一键安装，彻底消除系统未签名提示）**：  
+  👉 **[Microsoft Store 微软应用商店一键安装（`9NTL1MQ8FVW0`）](https://apps.microsoft.com/detail/9NTL1MQ8FVW0)**
+- **免安装绿色便携包**（功能 100% 一致，免装 Python，19 模块原生 C 机器码加固）：
 
 | 版本 | 适用操作系统 | 体积 | 文件校验码（SHA-256） | 下载入口 |
 | :--- | :--- | :---: | :--- | :--- |
-| **Win10 / Win11 64 位原生版** | Windows 10（1809+）/ Windows 11 64 位 | 24.27 MB | `68E793C6A1B3AB898951B5A5B920CA0B26C732401C77C3267D6065132EDB1AD2` | [Releases 页面下载](../../releases/latest) |
-| **Win7 32 位全兼容版** | **Windows 7 SP1（32/64 位）**、Win8、Win10、Win11 全通吃 | 16.40 MB | `70187513363213EFCB35CD2FCBC11E54AE45A661D67A4877D6DF4CDD8952B925` | [Releases 页面下载](../../releases/latest) |
+| **Win10 / Win11 64 位原生版** | Windows 10（1809+）/ Windows 11 64 位 | 26.46 MB | `AE51DCE8976DB34A61675D800B0D91FDA0FB8FA346F9969568F98D99D47F6FE1` | [Releases 页面下载](../../releases/latest) |
+| **Win7 32 位全兼容版（零补丁三层兜底）** | **Windows 7 SP1（32/64 位）**、Win8、Win10、Win11 全通吃 | 19.54 MB | `799D48FBEE9E07C9C472B5F60E231BE1823EE86158C652D651994CDE752F91FC` | [Releases 页面下载](../../releases/latest) |
 
 > **如何核验下载包未被篡改（PowerShell）**：
 > ```powershell
@@ -98,12 +100,12 @@
 
 ---
 
-## 五、核心亮点
+## 五、核心亮点（`v1.1.0`）
 
-- **100% 纯离线零上传**：完全本地运行，不调用云端服务、不上传任何文档、平时零后台联网，离线电脑与日常办公机均可安心保护文档隐私。
-- **真实 Word / WPS 内嵌联动 + 底层零僵尸进程**：内嵌模式单条修订 ~260ms 极速生效；内置 **Win32 Job Object** 进程守护，退出软件自动保存并彻底回收后台 Office 实例，不留隐藏残留、不拖慢电脑。
-- **六大维度精准体检**：严格区分 `仿宋_GB2312` vs `仿宋`、0.5 pt 字号、1~5 级多级标题、行距与伪缩进、**正文与表格单元格多余空行物理清除**、三线表与跨页属性、**大表格表单容器穿透识别**（开题/中期/基金申报表不漏审）、**Word/WPS 原生 OMML + MathType（含 `MACROBUTTON` 自动编号）+ Word `#(1)` + 老式 `{ EQ ... }` 域公式 + 独立公式缺号提醒**、四层纯离线「公式图片 vs 真插图」判别与中英标点检查。
-- **中英双语、4 套清爽主题 & 纯手动检查更新**：一键 `中 / EN` 切换，内置 4 套经典主题；右上角 **`关于/反馈`** 内置**纯手动「检查新版本」按钮**（平时 0 联网，主动点击才只读拉取 **[格盾工具架 GuardShelf 官网](https://zhenxing-zhang.github.io/)** 版本清单并提供一键浏览器跳转下载）。
+- **100% 纯离线零上传 + 微软商店 & Win7 零补丁全兼容**：完全本地运行、平时零后台联网；Win10/11 可从 **Microsoft Store** 一键安装，Win7 SP1 老机便携版内置零 CRT 外壳 + 微软原版 UCRT + 三层界面自动兜底（WebView2 → 本地离线浏览器 → 纯 Win32 经典桌面），开箱即用。
+- **千页/上万页超大文档智能分章 + 零篡改流式导出**：1～2 秒流式预检按本机硬件自适应分章，与整篇审查 **100% 严格等价**；内嵌 Word 采用锁域只读镜像保护全篇交叉引用，右侧**「安全改字」**将公式/图片/`SEQ`/`REF` 域锁为保护胶囊；支持 **O(1) 低内存流式导出 + 整篇/分章统一的零篡改结构门禁校验**。
+- **四象限全功能拉齐（`非内嵌 / 内嵌 Word/WPS（含弹出窗）× 分章 / 整篇`）**：真实 Word/WPS 实时红线修订 + Win32 Job 零僵尸进程回收，标题越级/跳号采用**独立焦橙色告警框**与天蓝标题字体框分离，新增真 Word 深色聚焦框、顶部色标实时过滤 Word 纸面标色、全模式统一顶部当前段标记栏与实时字体读数、0ms 极速弹射定位与非内嵌双屏同步滚动。
+- **六分区精简规则卡 & 双语精细审修**：1～9 级自由增删标题 + 混搭相对连号一键顺延，Word 原生口径字体/段落/制表位弹窗；10 项中英双语标点、西文弯引号字体修复与国标空格开关；8 档中英文独立图题/表题空格规范；表格封装 `(a)(b)(c)(d)` 组合子图穿透识别；全栈 OMML/MathType/EQ/公式截图审查，支持单点修复 / 本段同类 / 同组全修三档精准粒度。
 
 ---
 

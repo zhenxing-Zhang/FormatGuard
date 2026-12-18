@@ -8,9 +8,9 @@
 
 ### 🌐 **English** ｜ **[简体中文](README_ZH.md)**
 
-**Version: `v1.0.0`** · **Part of [GuardShelf (`格盾工具架`)](https://zhenxing-zhang.github.io/)** · **Zero Cloud / Zero AI Hallucinations** · **No Python Required** · **Windows 7 (32-bit) – Windows 11 (64-bit)**
+**Version: `v1.1.0`** · **Part of [GuardShelf (`格盾工具架`)](https://zhenxing-zhang.github.io/)** · **Zero Cloud / Zero AI Hallucinations** · **10,000+ Page Ready** · **Windows 7 (32-bit) – Windows 11 (64-bit)**
 
-🌐 **[Official Website (`GuardShelf`)](https://zhenxing-zhang.github.io/)** ｜ 📘 **[English User Manual](docs/USER_MANUAL_EN.md)** ｜ 📖 **[中文完整使用手册](docs/USER_MANUAL_ZH.md)** ｜ 🎬 **[Bilingual Video Script & SRT Subtitles](docs/video/VIDEO_SCRIPT_BILINGUAL.md)** ｜ ⬇️ **[Download from Releases](../../releases/latest)** ｜ 📜 **[License](LICENSE.txt)**
+🏪 **[Install Free on Microsoft Store](https://apps.microsoft.com/detail/9NTL1MQ8FVW0)** ｜ 🌐 **[Official Website (`GuardShelf`)](https://zhenxing-zhang.github.io/)** ｜ 📘 **[English User Manual](docs/USER_MANUAL_EN.md)** ｜ 📖 **[中文完整使用手册](docs/USER_MANUAL_ZH.md)** ｜ ⬇️ **[Download Portable ZIPs](../../releases/latest)** ｜ 📜 **[License](LICENSE.txt)**
 
 </div>
 
@@ -29,8 +29,8 @@
 
 ![FormatGuard Animated Workflow Preview](assets/demo_preview.gif)
 
-🎬 **Full `04:37` 1080p Step-by-Step Walkthrough Video (Pure English UI + Real Embedded Word + Spoken English Voiceover + Bilingual EN/ZH Subtitles, 8.40 MB)**: Download `FormatGuard_Demo_Tutorial_1080p_Bilingual.mp4` from **[Releases](../../releases/latest)**  
-📄 Matching Bilingual Script & `.srt` Subtitles: [VIDEO_SCRIPT_BILINGUAL.md](docs/video/VIDEO_SCRIPT_BILINGUAL.md) ｜ [Bilingual SRT](docs/video/demo_subtitles_bilingual.srt) ｜ [EN CC](docs/video/demo_subtitles_en.srt) ｜ [中文 CC](docs/video/demo_subtitles_zh.srt)
+🎬 **NEW `v1.1.0` Full 24-Chapter 1080p Bilingual Detailed Tutorial (Native MP4 Chapters + Dual ZH/EN Subtitles + Offline Click-to-Jump HTML Player)**: Download `FormatGuard_v1.1.0_Detailed_Tutorial_1080p_Bilingual.mp4` + `FormatGuard_v1.1.0_Tutorial_Player_Bilingual.html` from **[Releases](../../releases/latest)**  
+🎬 **Quick `04:37` English Walkthrough**: `FormatGuard_Demo_Tutorial_1080p_Bilingual.mp4` ([Script & SRT](docs/video/VIDEO_SCRIPT_BILINGUAL.md))
 
 </div>
 
@@ -55,14 +55,16 @@
 
 ---
 
-## 2. Quick Download (`v1.0.0` Dual-Architecture Builds)
+## 2. Quick Download (`v1.1.0` Microsoft Store & Dual-Architecture Portable Builds)
 
-Both packages offer **100% identical features** — portable, no Python installation required:
+- **Recommended for Windows 10 / 11 (1-Click Official Install, Microsoft-Signed, Zero SmartScreen Popups)**:  
+  👉 **[Get FormatGuard Free on Microsoft Store (`9NTL1MQ8FVW0`)](https://apps.microsoft.com/detail/9NTL1MQ8FVW0)**
+- **Portable Offline ZIPs** (100% identical features, zero Python installation, 19-module native C hardened builds):
 
 | Edition | Supported Windows Versions | Size | SHA-256 Checksum | Download |
 | :--- | :--- | :---: | :--- | :--- |
-| **Windows 10 / 11 (64-bit Native)** | Windows 10 (1809+) / Windows 11 64-bit | 24.27 MB | `68E793C6A1B3AB898951B5A5B920CA0B26C732401C77C3267D6065132EDB1AD2` | [Download on Releases](../../releases/latest) |
-| **Windows 7 32-bit Universal** | **Windows 7 SP1 (32/64-bit)**, Win8, Win10, Win11 | 16.40 MB | `70187513363213EFCB35CD2FCBC11E54AE45A661D67A4877D6DF4CDD8952B925` | [Download on Releases](../../releases/latest) |
+| **Windows 10 / 11 (64-bit Native)** | Windows 10 (1809+) / Windows 11 64-bit | 26.46 MB | `AE51DCE8976DB34A61675D800B0D91FDA0FB8FA346F9969568F98D99D47F6FE1` | [Download on Releases](../../releases/latest) |
+| **Windows 7 32-bit Universal (Zero-Patch 3-Tier)** | **Windows 7 SP1 (32/64-bit)**, Win8, Win10, Win11 | 19.54 MB | `799D48FBEE9E07C9C472B5F60E231BE1823EE86158C652D651994CDE752F91FC` | [Download on Releases](../../releases/latest) |
 
 > **Verify Archive Integrity (PowerShell)**:
 > ```powershell
@@ -97,12 +99,12 @@ Modern `.docx` files follow the open international **OOXML (ISO/IEC 29500)** sta
 
 ---
 
-## 5. Core Highlights
+## 5. Core Highlights (`v1.1.0`)
 
-- **100% Pure-Offline & Privacy-First**: Runs entirely locally with zero cloud APIs, zero document uploads, and zero background network calls — safe for offline workstations and everyday offices alike.
-- **Live Embedded Microsoft Word / WPS + Zero Zombie Processes**: ~260ms response per live fix inside real Word/WPS; built-in **Win32 Job Object** guard automatically saves and cleanly terminates any FormatGuard-spawned Office instance on exit.
-- **Six-Dimension Precision Auditing**: Strict font & `0.5 pt` size matching (separate CJK / Latin slots, protects equations & super/subscripts), L1–L5 headings, spacing & fake-indent cleanup, **physical blank-line removal in body paragraphs & table cells**, three-line/grid tables & captions, **smart penetration of large form-container cells** (proposal/mid-term/grant forms), and **full-stack equation auditing** (Word/WPS OMML, MathType/WPS OLE with `MACROBUTTON` auto-numbering, Word `#(1)` numbering, legacy `{ EQ ... }` fields, optional missing-number alerts, and 4-layer offline formula-image vs. real-figure classification with manual gray-zone confirmation).
-- **Bilingual UI (`EN / 中文`), 4 Metro Themes & Strictly Opt-In Update Check**: Instant language switch across UI, tooltips, rule cards, and diagnostics; resizable & collapsible Review Pane; strictly manual-click `Check for Updates` inside **`About / Feedback`** linked to the **[GuardShelf Official Hub](https://zhenxing-zhang.github.io/)**.
+- **100% Pure-Offline & Privacy-First**: Runs entirely locally with zero cloud APIs, zero document uploads, and zero background network calls — available via **Microsoft Store** and **zero-patch Win7 SP1 3-tier portable builds** (WebView2 → Offline Browser → Native Win32 Classic Desktop).
+- **1,000–10,000+ Page Mega-Document Chapter Mode & Zero-Tampering Export**: 1–2s hardware-adaptive streaming probe splits giant manuscripts cleanly with **100% audit parity** vs. Full-Doc Mode, locked-field read-only Word mirror, right-pane **Safe Text Edit** (locking equations, images & `SEQ`/`REF` fields into unbreakable capsules), and **O(1)-RAM streaming export + Zero-Tampering Integrity Gate**.
+- **Full 4-Quadrant Union Parity (`Standalone / Embedded Word/WPS × Chapter / Full-Doc`)**: ~260ms live Track Changes inside real Word/WPS with Win32 Job cleanup, dedicated **burnt-orange heading-jump alert boxes** cleanly separated from cyan heading font highlights, pinpoint dark focus box, live paper color filtering, unified top Current-Paragraph pill bar & live font/layout readout, 0ms instant snap-jump, and Standalone Dual-Split sync scrolling.
+- **Compact 6-Partition Rule Card & Bilingual Precision Engine**: Expandable/deletable 1–9 heading levels with smart relative sub-chains (`一、→ 1. → 1.1 → 1.1.1`), Word-faithful Font/Paragraph/Tab Stops dialogs, 10 bilingual punctuation/quote-font/GB-space checks, 8 independent ZH/EN figure & table caption spacing selectors, borderless `(a)(b)(c)(d)` subfigure table recognition, full-stack OMML/MathType/EQ/formula-image auditing, and 3-tier fix granularity (`Single Spot` / `Para Rule` / `Group`).
 
 ---
 
