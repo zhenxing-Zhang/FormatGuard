@@ -1,4 +1,4 @@
-# FormatGuard (`格审`) `v1.0.0` — Complete User Manual (English)
+# FormatGuard (`格审`) `v1.1.0` — Complete User Manual (English)
 
 > **100% Pure-Offline Desktop Workbench · Zero Python Required · Strictly Read-Only Originals · Windows 7 (32-bit) to Windows 11 (64-bit)**  
 > 中文手册：[中文完整使用手册](USER_MANUAL_ZH.md) ｜ Home：[README.md](../README.md)
@@ -19,24 +19,22 @@
 
 ## 1. Download, Extraction & First Launch
 
-### 1.1 Choose Your Package (100% Identical Features)
-- **Windows 10 (1809+) / Windows 11 (64-bit)**: Download `FormatGuard_Win10_Win11_x64.zip` (24.27 MB). Runs out of the box with zero runtime dependencies.
-- **Windows 7 SP1 (32-bit / 64-bit) & Legacy PCs**: Download `FormatGuard_Win7_32.zip` (16.40 MB). On a fresh Windows 7 SP1 machine, install once offline:
-  1. **Microsoft Edge WebView2 Runtime v109 (x86 offline installer)**;
-  2. If missing on older Win7 images: **Visual C++ 2015–2019 Redistributable (x86)** and **.NET Framework 4.7.2/4.8**.
+### 1.1 Choose Your Installation Method (100% Identical Features)
+- **Microsoft Store Edition (Recommended for Windows 10 1809+ / Windows 11)**: Install free in 1 click from **[Microsoft Store (`9NTL1MQ8FVW0`)](https://apps.microsoft.com/detail/9NTL1MQ8FVW0)** — Microsoft-signed, zero SmartScreen popups, automatic updates.
+- **Universal Portable ZIP (`FormatGuard_Universal.zip`, 19.42 MB)**: One single pure-English archive covering **Windows 7 SP1 (32/64-bit), Windows 8, Windows 10, and Windows 11**! Bundles a zero-CRT launcher, official Microsoft Win7 UCRT, and a 3-tier UI fallback (WebView2 → Local Offline Browser → Pure Win32 Classic Desktop) requiring zero manual patches.
 
 ### 1.2 Extract & Run (30 Seconds)
 1. **Unzip the entire archive** to a folder such as `D:\FormatGuard\`.
-2. Double-click **`格审_FormatGuard.exe`** to launch.
-3. Optional: Double-click **`创建桌面快捷方式.vbs`** in the same folder to create a desktop shortcut with the green shield `G` icon.
+2. Double-click **`FormatGuard.exe`** to launch.
+3. Optional: Double-click **`Create_Desktop_Shortcut.vbs`** in the same folder to create a desktop shortcut with the green shield `G` icon.
 
-> ⚠️ **Important**: Never move `格审_FormatGuard.exe` out of its folder by itself — it must remain alongside the `_internal` folder.
+> ⚠️ **Important**: Never move `FormatGuard.exe` out of its folder by itself — it must remain alongside the `_internal` folder.
 
 ### 1.3 Windows SmartScreen Verification
-Because FormatGuard is distributed as freeware without a commercial EV code-signing certificate, Windows SmartScreen may show *"Windows protected your PC"* on first run:
+For the portable ZIP archive, Windows SmartScreen may show *"Windows protected your PC"* on first run:
 1. Verify the ZIP's SHA-256 hash against [SHA256SUMS.txt](../SHA256SUMS.txt):
    ```powershell
-   Get-FileHash .\FormatGuard_Win10_Win11_x64.zip -Algorithm SHA256
+   Get-FileHash .\FormatGuard_Universal.zip -Algorithm SHA256
    ```
 2. Click **"More info" → "Run anyway"**. You may disconnect from the internet before launching to verify its 100% offline execution.
 

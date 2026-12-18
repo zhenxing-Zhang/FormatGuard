@@ -55,20 +55,20 @@
 
 ---
 
-## 2. Quick Download (`v1.1.0` Microsoft Store & Dual-Architecture Portable Builds)
+## 2. Quick Download (`v1.1.0` Microsoft Store & Universal All-in-One Portable)
 
 - **Recommended for Windows 10 / 11 (1-Click Official Install, Microsoft-Signed, Zero SmartScreen Popups)**:  
   👉 **[Get FormatGuard Free on Microsoft Store (`9NTL1MQ8FVW0`)](https://apps.microsoft.com/detail/9NTL1MQ8FVW0)**
-- **Portable Offline ZIPs** (100% identical features, zero Python installation, 19-module native C hardened builds):
+- **Universal Portable Offline ZIP** (one single pure-English package covering Windows 7 SP1 through Windows 11, 32-bit & 64-bit, zero Python installation, 19-module native C hardened build):
 
 | Edition | Supported Windows Versions | Size | SHA-256 Checksum | Download |
 | :--- | :--- | :---: | :--- | :--- |
-| **Windows 10 / 11 (64-bit Native)** | Windows 10 (1809+) / Windows 11 64-bit | 26.46 MB | `AE51DCE8976DB34A61675D800B0D91FDA0FB8FA346F9969568F98D99D47F6FE1` | [Download on Releases](../../releases/latest) |
-| **Windows 7 32-bit Universal (Zero-Patch 3-Tier)** | **Windows 7 SP1 (32/64-bit)**, Win8, Win10, Win11 | 19.54 MB | `799D48FBEE9E07C9C472B5F60E231BE1823EE86158C652D651994CDE752F91FC` | [Download on Releases](../../releases/latest) |
+| **Microsoft Store Edition** | Windows 10 (1809+) / Windows 11 | Official Store | Microsoft-Signed (`9NTL1MQ8FVW0`) | [Install on Store](https://apps.microsoft.com/detail/9NTL1MQ8FVW0) |
+| **`FormatGuard_Universal.zip` (All-in-One)** | **Windows 7 SP1 (32/64-bit)**, Win8, Win10, Win11 | 19.42 MB | `30DFE5CF16C0978D42E9BF7999EFA6F7BE2D70AD1624242EAD7829EA02DBE443` | [Download on Releases](../../releases/latest) |
 
 > **Verify Archive Integrity (PowerShell)**:
 > ```powershell
-> Get-FileHash .\FormatGuard_Win10_Win11_x64.zip -Algorithm SHA256
+> Get-FileHash .\FormatGuard_Universal.zip -Algorithm SHA256
 > ```
 > Confirm the hash matches the table above and [SHA256SUMS.txt](SHA256SUMS.txt).
 
@@ -76,7 +76,7 @@
 
 ## 3. 30-Second Quickstart
 
-1. **Extract & Launch**: Unzip the full archive to any local folder (e.g., `D:\FormatGuard\`) and double-click **`格审_FormatGuard.exe`** (click **`EN`** in the top-right bar to switch the entire interface into English; double-click **`创建桌面快捷方式.vbs`** to add a desktop shortcut).
+1. **Extract & Launch**: Unzip the full archive to any local folder (e.g., `D:\FormatGuard\`) and double-click **`FormatGuard.exe`** (click **`EN`** / **`中`** in the top-right bar anytime to toggle English & Chinese UI; double-click **`Create_Desktop_Shortcut.vbs`** to add a desktop shortcut).
 2. **Choose or Import a Template**: Select a built-in preset (English Academic / Technical Report, Chinese Thesis, Engineering Report, or Official Standard GB/T 9704), or click **`Templates ▾`** to import your organization's `.docx / .dotx / .doc / .wps` sample or paste written style guidelines.
 3. **Audit & Repair Live**: Drag and drop your `.docx / .doc / .wps` draft for instant 6-color precision diagnostics. Click **`Embed Word/WPS ▾`** to embed a live Microsoft Word or WPS window on the left with native Track Changes (~260ms per fix), plus **group undo, single-item undo, and multi-step `Ctrl+Z`**.
 4. **Export Clean & Tracked Deliverables**: Click **`✓ Finish`** at the bottom-right to pick any combination of **Highlighted Tracked Copy** (strips all unfixed highlights, keeping emerald markers + native Word redlines + comment balloons ONLY on approved fixes) and **Spotless Clean Final** (zero shading, zero redlines, ready to submit). **Your original file stays 100% read-only.**

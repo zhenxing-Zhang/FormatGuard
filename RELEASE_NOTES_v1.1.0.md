@@ -10,7 +10,7 @@
 
 - **Microsoft Store Official Launch + Zero-Patch Win7 SP1 3-Tier Rescue**:
   - Now officially available on **Microsoft Store (`9NTL1MQ8FVW0`)** for effortless 1-click installation on Windows 10/11 with Microsoft-trusted signing.
-  - Portable **Win7 32-bit Universal (`FormatGuard_Win7_32.zip`)** rebuilt with a zero-CRT pure Win32 outer launcher (`KERNEL32` + `USER32` only), bundled Microsoft-signed Win7 App-Local UCRT, and a **3-tier zero-dead-end UI fallback** (Edge WebView2 → Local Offline Browser → Pure Win32 Classic Desktop Workbench) — runs even on bare 2011 Win7 SP1 machines with zero updates or third-party browsers!
+  - Unified pure-English portable package (**`FormatGuard_Universal.zip`**) covers **Windows 7 SP1 (32/64-bit) through Windows 11 (64-bit)** in one single archive — rebuilt with a zero-CRT pure Win32 outer launcher (`KERNEL32` + `USER32` only), bundled Microsoft-signed Win7 App-Local UCRT, and a **3-tier zero-dead-end UI fallback** (Edge WebView2 → Local Offline Browser → Pure Win32 Classic Desktop Workbench) that runs even on bare 2011 Win7 SP1 machines with zero updates or third-party browsers!
 - **1,000–10,000+ Page Mega-Document Engine (Hardware-Adaptive Streaming Chapter Mode)**:
   - 1–2 second streaming XML pre-load probe automatically profiles local RAM/CPU and splits mega reports along clean heading boundaries without freezing or running out of memory.
   - **Locked-Field Read-Only Embedded Word Mirror** + right-pane **Safe Text Edit** locks equations, images, `SEQ`/`REF` fields, and super/subscripts into unbreakable capsules while generating exact Track-Changes diffs with full `Ctrl+Z` undo.
@@ -28,7 +28,7 @@
 
 - **微软应用商店正式上线 + Win7 SP1 零补丁三层兜底全兼容**：
   - Win10 / Win11 用户现可直接前往 **[Microsoft Store（9NTL1MQ8FVW0）](https://apps.microsoft.com/detail/9NTL1MQ8FVW0)** 免费一键安装（微软官方签名，彻底消除系统未签名提示）。
-  - 便携版 **Win7 32 位全兼容包**升级零 CRT 纯 Win32 外壳（仅依赖 `KERNEL32 + USER32`）+ 内置微软原版 Win7 UCRT + 三层自动兜底界面（原生 WebView2 → 本地离线浏览器 → 纯 Win32 经典桌面工作台），哪怕无补丁、无现代浏览器的老旧 Win7 SP1 也能直接启动运行。
+  - 绿色便携版统一为纯英文全兼容通用包（**`FormatGuard_Universal.zip`**），一包通吃 **Win7 SP1（32/64位）至 Win11（64位）**——内置零 CRT 纯 Win32 外壳（仅依赖 `KERNEL32 + USER32`）+ 微软原版 Win7 UCRT + 三层自动兜底界面（原生 WebView2 → 本地离线浏览器 → 纯 Win32 经典桌面工作台），哪怕无补丁、无现代浏览器的老旧 Win7 SP1 也能直接启动运行。
 - **千页/上万页超大文档引擎（硬件自适应智能分章 + 流式零篡改导出）**：
   - 导入前 1～2 秒流式预检，自动检测本机内存/CPU 并按真实大标题智能切章，彻底告别千页大稿卡死。
   - 分章内嵌 Word 采用**锁域只读镜像**保护全篇交叉引用；右侧新增**「安全改字」**编辑器，将公式、图片、自动编号域与上下标锁为不可误删保护胶囊，精准生成红线且支持 `Ctrl+Z` 撤回。
@@ -46,9 +46,8 @@
 
 | Asset | Description | Size | SHA-256 |
 | :--- | :--- | :---: | :--- |
-| **`FormatGuard_Win10_Win11_x64.zip`** | Windows 10 (1809+) / Windows 11 64-bit Portable (19 native C `.pyd`) | **26.46 MB** | `AE51DCE8976DB34A61675D800B0D91FDA0FB8FA346F9969568F98D99D47F6FE1` |
-| **`FormatGuard_Win7_32.zip`** | Windows 7 SP1 (32/64-bit) – Win11 Zero-Patch 3-Tier Universal (19 native C `.pyd`) | **19.54 MB** | `799D48FBEE9E07C9C472B5F60E231BE1823EE86158C652D651994CDE752F91FC` |
+| **`FormatGuard_Universal.zip`** | **Universal All-in-One Portable** (Windows 7 SP1 32/64-bit – Windows 11, pure-English `FormatGuard.exe`, zero-patch 3-tier fallback, 19 native C `.pyd`) | **19.42 MB** | `30DFE5CF16C0978D42E9BF7999EFA6F7BE2D70AD1624242EAD7829EA02DBE443` |
 | **`FormatGuard_v1.1.0_Detailed_Tutorial_1080p_Bilingual.mp4`** | Full `27:08` 24-Chapter 1080p Walkthrough (**Spoken English Voiceover + Pure EN UI + Dual EN/ZH Subtitles + 24 Native MP4 Chapters**) | **83.17 MB** | — |
 | **`FormatGuard_v1.1.0_Tutorial_Player_Bilingual.html`** | Offline Clickable 24-Chapter Bilingual Indexed Video Player (Place beside the MP4) | 7 KB | — |
 | **`FormatGuard_v1.1.0_Detailed_Tutorial_1080p_Bilingual.srt`** | Exact Beat-Synced Dual EN/ZH Subtitles (182 cues) | 38 KB | — |
-| **`SHA256SUMS.txt`** | Checksum manifest for archive verification | 188 B | — |
+| **`SHA256SUMS.txt`** | Checksum manifest for archive verification | 93 B | — |

@@ -56,20 +56,20 @@
 
 ---
 
-## 二、快速下载（`v1.1.0` 微软商店官方版 & 绿色一码双包）
+## 二、快速下载（`v1.1.0` 微软应用商店 & 绿色全兼容通用包）
 
 - **Win10 / Win11 首选（微软官方签名，免费一键安装，彻底消除系统未签名提示）**：  
   👉 **[Microsoft Store 微软应用商店一键安装（`9NTL1MQ8FVW0`）](https://apps.microsoft.com/detail/9NTL1MQ8FVW0)**
-- **免安装绿色便携包**（功能 100% 一致，免装 Python，19 模块原生 C 机器码加固）：
+- **绿色便携全兼容通用包**（一个包通吃 Windows 7 SP1 至 Windows 11 32/64 位，纯英文目录与程序名，免装 Python，19 模块原生 C 机器码加固）：
 
 | 版本 | 适用操作系统 | 体积 | 文件校验码（SHA-256） | 下载入口 |
 | :--- | :--- | :---: | :--- | :--- |
-| **Win10 / Win11 64 位原生版** | Windows 10（1809+）/ Windows 11 64 位 | 26.46 MB | `AE51DCE8976DB34A61675D800B0D91FDA0FB8FA346F9969568F98D99D47F6FE1` | [Releases 页面下载](../../releases/latest) |
-| **Win7 32 位全兼容版（零补丁三层兜底）** | **Windows 7 SP1（32/64 位）**、Win8、Win10、Win11 全通吃 | 19.54 MB | `799D48FBEE9E07C9C472B5F60E231BE1823EE86158C652D651994CDE752F91FC` | [Releases 页面下载](../../releases/latest) |
+| **Microsoft Store 微软应用商店版** | Windows 10（1809+）/ Windows 11 | 官方商店 | 微软官方受信任签名（`9NTL1MQ8FVW0`） | [前往微软商店安装](https://apps.microsoft.com/detail/9NTL1MQ8FVW0) |
+| **`FormatGuard_Universal.zip`（全兼容通用绿色包）** | **Windows 7 SP1（32/64 位）**、Win8、Win10、Win11 全通吃 | 19.42 MB | `30DFE5CF16C0978D42E9BF7999EFA6F7BE2D70AD1624242EAD7829EA02DBE443` | [Releases 页面下载](../../releases/latest) |
 
 > **如何核验下载包未被篡改（PowerShell）**：
 > ```powershell
-> Get-FileHash .\FormatGuard_Win10_Win11_x64.zip -Algorithm SHA256
+> Get-FileHash .\FormatGuard_Universal.zip -Algorithm SHA256
 > ```
 > 核对结果与上表及 [SHA256SUMS.txt](SHA256SUMS.txt) 完全一致即可放心运行。
 
@@ -77,7 +77,7 @@
 
 ## 三、30 秒上手使用方式
 
-1. **完整解压运行**：将下载的 `.zip` 解压至任意目录（如 `D:\FormatGuard\`），双击 **`格审_FormatGuard.exe`** 启动（也可双击 **`创建桌面快捷方式.vbs`** 生成桌面图标）。
+1. **完整解压运行**：将下载的 `FormatGuard_Universal.zip` 解压至任意目录（如 `D:\FormatGuard\`），双击 **`FormatGuard.exe`** 启动（也可双击 **`Create_Desktop_Shortcut.vbs`** 一键生成桌面绿盾图标；右上角随时切换 `[中]` / `[EN]` 界面）。
 2. **选定或导入规范**：直接选用内置预设（科研进展报告 / GB/T 9704 公文国标 / 高校学位论文 / 英文技术报告），或点 **`模板 ▾`** 导入单位 `.docx/.dotx/.doc/.wps` 范文 / 粘贴文字格式要求自动提取规则卡。
 3. **拖入报告实时审修**：拖入待审长报告（支持 `.docx/.doc/.wps`）即刻 6 色精准标错；点顶栏 **`内嵌 Word/WPS ▾`** 可直接把真实 Word/WPS 嵌进工作台左侧实时划出原生红线修订，支持 **按组撤回、单条撤回、全局 `Ctrl+Z` 多步撤销**。
 4. **一键双成品交付**：点右下角 **`✓ 审查完毕`**，自由勾选输出**「已修标亮修订版」**（自动清光未修处底纹，仅对已修处保留翠绿标亮 + 原生修订红线 + 修改原因批注）与**「干净终稿」**（0 底纹 0 修订 0 批注，直接提交打印），**原稿 100% 零改动**。

@@ -1,4 +1,4 @@
-# 格审 FormatGuard `v1.0.0` 完整使用手册（中文版）
+# 格审 FormatGuard `v1.1.0` 完整使用手册（中文版）
 
 > **100% 纯离线桌面工作台 · 免装 Python · 原稿绝对只读不覆写 · 支持 Win7 32 位 ~ Win11 64 位**  
 > 英文手册见：[English User Manual](USER_MANUAL_EN.md) ｜ 返回主页：[README_ZH.md](../README_ZH.md)
@@ -19,25 +19,22 @@
 
 ## 1. 下载、解压与首次启动
 
-### 1.1 选择合适版本（两版功能 100% 一致）
-- **Win10 / Win11 64 位电脑**：下载 `FormatGuard_Win10_Win11_x64.zip`（24.27 MB），**开箱即用**，无需安装 Python 或任何运行库。
-- **Win7（32/64 位）或老办公机**：下载 `FormatGuard_Win7_32.zip`（16.40 MB）。首次运行需确保系统具备：
-  1. **Windows 7 SP1**；
-  2. 微软官方 **Microsoft Edge WebView2 Runtime v109（x86 离线版）**；
-  3. 如老系统缺基础组件，补装 **Visual C++ 2015–2019 Redistributable (x86)** 与 **.NET Framework 4.7.2/4.8**（装完一次后即可永久离线运行）。
+### 1.1 获取方式（功能 100% 一致）
+- **Microsoft Store 微软应用商店版（Win10 / Win11 首选）**：前往 **[Microsoft Store（`9NTL1MQ8FVW0`）](https://apps.microsoft.com/detail/9NTL1MQ8FVW0)** 免费一键安装，微软官方签名、零蓝屏提示、自动静默更新。
+- **全兼容通用绿色便携包（`FormatGuard_Universal.zip`，19.42 MB）**：一个包通吃 **Windows 7 SP1（32/64 位）、Win8、Win10、Win11** 全部电脑！内置零 CRT 外壳、微软官方数字签名 Win7 UCRT 与三层界面自动兜底（WebView2 → 本地离线浏览器 → 纯 Win32 经典桌面），免补丁免装环境，解压双击即用。
 
 ### 1.2 正确解压与启动（30 秒完成）
-1. 将下载的 `.zip` **完整解压**到本地目录（例如 `D:\FormatGuard\`）；
-2. 双击目录中的 **`格审_FormatGuard.exe`** 启动；
-3. 如需在桌面放置图标，双击同目录的 **`创建桌面快捷方式.vbs`** 即可生成绿盾 `G` 快捷方式。
+1. 将下载的 `FormatGuard_Universal.zip` **完整解压**到本地目录（例如 `D:\FormatGuard\`）；
+2. 双击目录中的 **`FormatGuard.exe`** 启动；
+3. 如需在桌面放置图标，双击同目录的 **`Create_Desktop_Shortcut.vbs`** 即可生成绿盾 `G` 快捷方式。
 
-> ⚠️ **注意**：切勿将 `格审_FormatGuard.exe` 单独剪切或拖到桌面（它必须与同目录下的 `_internal` 文件夹放在一起）。
+> ⚠️ **注意**：切勿将 `FormatGuard.exe` 单独剪切或拖到桌面（它必须与同目录下的 `_internal` 文件夹放在一起）。
 
 ### 1.3 Windows SmartScreen 蓝屏提示处理
-由于本工具为个人纯离线免费软件、暂未购置年度商业代码签名证书，Windows 首次运行时可能弹出「Windows 已保护你的电脑」：
+使用绿色便携压缩包首次运行时，Windows 可能弹出「Windows 已保护你的电脑」：
 1. 建议先用 PowerShell 核验压缩包 SHA-256 是否与发布页 [SHA256SUMS.txt](../SHA256SUMS.txt) 一致：
    ```powershell
-   Get-FileHash .\FormatGuard_Win10_Win11_x64.zip -Algorithm SHA256
+   Get-FileHash .\FormatGuard_Universal.zip -Algorithm SHA256
    ```
 2. 确认一致后，在蓝色提示框中点击 **「更多信息」→「仍要运行」** 即可（全程可拔网线离线验证零联网）。
 
