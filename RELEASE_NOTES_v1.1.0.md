@@ -42,12 +42,14 @@
 
 ---
 
-## Downloads & SHA-256 Checksums (`v1.1.0`)
+## Downloads & SHA-256 Checksum (`v1.1.0`)
 
-| Asset | Description | Size | SHA-256 |
-| :--- | :--- | :---: | :--- |
-| **`FormatGuard_Universal.zip`** | **Universal All-in-One Portable** (Windows 7 SP1 32/64-bit – Windows 11, pure-English `FormatGuard.exe`, zero-patch 3-tier fallback, 19 native C `.pyd`) | **19.42 MB** | `30DFE5CF16C0978D42E9BF7999EFA6F7BE2D70AD1624242EAD7829EA02DBE443` |
-| **`FormatGuard_v1.1.0_Detailed_Tutorial_1080p_Bilingual.mp4`** | Full `27:08` 24-Chapter 1080p Walkthrough (**Spoken English Voiceover + Pure EN UI + Dual EN/ZH Subtitles + 24 Native MP4 Chapters**) | **83.17 MB** | — |
-| **`FormatGuard_v1.1.0_Tutorial_Player_Bilingual.html`** | Offline Clickable 24-Chapter Bilingual Indexed Video Player (Place beside the MP4) | 7 KB | — |
-| **`FormatGuard_v1.1.0_Detailed_Tutorial_1080p_Bilingual.srt`** | Exact Beat-Synced Dual EN/ZH Subtitles (182 cues) | 38 KB | — |
-| **`SHA256SUMS.txt`** | Checksum manifest for archive verification | 93 B | — |
+| Asset | Description | Size |
+| :--- | :--- | :---: |
+| **`FormatGuard_Universal.zip`** | **Universal All-in-One Portable** (Windows 7 SP1 32/64-bit – Windows 11, pure-English `FormatGuard.exe`, zero-patch 3-tier fallback, 19 native C `.pyd`) | **19.4 MB** |
+| **`FormatGuard_v1.1.0_Detailed_Tutorial_1080p_Bilingual.mp4`** | Full `27:08` 24-Chapter 1080p Walkthrough (**Spoken English Voiceover + Pure EN UI + Dual EN/ZH Subtitles + 24 Native MP4 Chapters**) | **83.2 MB** |
+| **`FormatGuard_v1.1.0_Tutorial_Player_Bilingual.html`** | Offline Clickable 24-Chapter Bilingual Indexed Video Player (Place beside the MP4) | 12.5 KB |
+| **`FormatGuard_v1.1.0_Detailed_Tutorial_1080p_Bilingual.srt`** | Exact Beat-Synced Dual EN/ZH Subtitles (182 cues) | 48.8 KB |
+| **`SHA256SUMS.txt`** | Checksum manifest for archive verification | 92 Bytes |
+
+- **`FormatGuard_Universal.zip` SHA-256**: `30DFE5CF16C0978D42E9BF7999EFA6F7BE2D70AD1624242EAD7829EA02DBE443`

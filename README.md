@@ -10,7 +10,8 @@
 
 **Version: `v1.1.0`** · **Part of [GuardShelf (`格盾工具架`)](https://zhenxing-zhang.github.io/)** · **Zero Cloud / Zero AI Hallucinations** · **10,000+ Page Ready** · **Windows 7 (32-bit) – Windows 11 (64-bit)**
 
-🏪 **[Install Free on Microsoft Store](https://apps.microsoft.com/detail/9NTL1MQ8FVW0)** ｜ 🌐 **[Official Website (`GuardShelf`)](https://zhenxing-zhang.github.io/)** ｜ 📘 **[English User Manual](docs/USER_MANUAL_EN.md)** ｜ 📖 **[中文完整使用手册](docs/USER_MANUAL_ZH.md)** ｜ ⬇️ **[Download Portable ZIPs](../../releases/latest)** ｜ 📜 **[License](LICENSE.txt)**
+🏪 **[Install Free on Microsoft Store](https://apps.microsoft.com/detail/9NTL1MQ8FVW0)** ｜ 🌐 **[Official Website (`GuardShelf`)](https://zhenxing-zhang.github.io/)** ｜ ⬇️ **[Download Portable ZIP](../../releases/latest)**  
+📘 **[English User Manual](docs/USER_MANUAL_EN.md)** ｜ 📘 **[中文完整使用手册](docs/USER_MANUAL_ZH.md)** ｜ 📜 **[License](LICENSE.txt)**
 
 </div>
 
@@ -61,16 +62,16 @@
   👉 **[Get FormatGuard Free on Microsoft Store (`9NTL1MQ8FVW0`)](https://apps.microsoft.com/detail/9NTL1MQ8FVW0)**
 - **Universal Portable Offline ZIP** (one single pure-English package covering Windows 7 SP1 through Windows 11, 32-bit & 64-bit, zero Python installation, 19-module native C hardened build):
 
-| Edition | Supported Windows Versions | Size | SHA-256 Checksum | Download |
-| :--- | :--- | :---: | :--- | :--- |
-| **Microsoft Store Edition** | Windows 10 (1809+) / Windows 11 | Official Store | Microsoft-Signed (`9NTL1MQ8FVW0`) | [Install on Store](https://apps.microsoft.com/detail/9NTL1MQ8FVW0) |
-| **`FormatGuard_Universal.zip` (All-in-One)** | **Windows 7 SP1 (32/64-bit)**, Win8, Win10, Win11 | 19.42 MB | `30DFE5CF16C0978D42E9BF7999EFA6F7BE2D70AD1624242EAD7829EA02DBE443` | [Download on Releases](../../releases/latest) |
+| Edition | Supported Windows Versions | Size | Download |
+| :--- | :--- | :---: | :--- |
+| **Microsoft Store Edition** | Windows 10 (1809+) / Windows 11 (Microsoft-Signed `9NTL1MQ8FVW0`) | Official Store | **[Install on Store ↗](https://apps.microsoft.com/detail/9NTL1MQ8FVW0)** |
+| **`FormatGuard_Universal.zip`** | **Windows 7 SP1 (32/64-bit)**, Win8, Win10, Win11 (All-in-One) | 19.42 MB | **[Download ZIP ↗](../../releases/download/v1.1.0/FormatGuard_Universal.zip)** |
 
-> **Verify Archive Integrity (PowerShell)**:
+> **Verify Archive Integrity (`SHA-256`, PowerShell)**:
 > ```powershell
 > Get-FileHash .\FormatGuard_Universal.zip -Algorithm SHA256
 > ```
-> Confirm the hash matches the table above and [SHA256SUMS.txt](SHA256SUMS.txt).
+> Expected SHA-256: `30DFE5CF16C0978D42E9BF7999EFA6F7BE2D70AD1624242EAD7829EA02DBE443` ([SHA256SUMS.txt](SHA256SUMS.txt))
 
 ---
 

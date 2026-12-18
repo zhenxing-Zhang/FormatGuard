@@ -10,7 +10,8 @@
 
 **版本：`v1.1.0`** · **[格盾工具架 GuardShelf](https://zhenxing-zhang.github.io/) 旗舰 #01** · **纯离线零上传 · 直接改 XML 零 AI 幻觉** · **万页级流畅审修** · **Win7 32 位 ~ Win11 64 位全兼容**
 
-🏪 **[微软应用商店免费一键装](https://apps.microsoft.com/detail/9NTL1MQ8FVW0)** ｜ 🌐 **[格盾工具架官网 (`GuardShelf`)](https://zhenxing-zhang.github.io/)** ｜ 📖 **[中文完整使用手册](docs/USER_MANUAL_ZH.md)** ｜ 📘 **[English User Manual](docs/USER_MANUAL_EN.md)** ｜ ⬇️ **[前往 Releases 下载绿色包](../../releases/latest)** ｜ 📜 **[许可协议 LICENSE](LICENSE.txt)**
+🏪 **[微软应用商店免费一键装](https://apps.microsoft.com/detail/9NTL1MQ8FVW0)** ｜ 🌐 **[格盾工具架官网 (`GuardShelf`)](https://zhenxing-zhang.github.io/)** ｜ ⬇️ **[下载全兼容绿色包](../../releases/latest)**  
+📘 **[中文完整使用手册](docs/USER_MANUAL_ZH.md)** ｜ 📘 **[English User Manual](docs/USER_MANUAL_EN.md)** ｜ 📜 **[许可协议 LICENSE](LICENSE.txt)**
 
 </div>
 
@@ -62,16 +63,16 @@
   👉 **[Microsoft Store 微软应用商店一键安装（`9NTL1MQ8FVW0`）](https://apps.microsoft.com/detail/9NTL1MQ8FVW0)**
 - **绿色便携全兼容通用包**（一个包通吃 Windows 7 SP1 至 Windows 11 32/64 位，纯英文目录与程序名，免装 Python，19 模块原生 C 机器码加固）：
 
-| 版本 | 适用操作系统 | 体积 | 文件校验码（SHA-256） | 下载入口 |
-| :--- | :--- | :---: | :--- | :--- |
-| **Microsoft Store 微软应用商店版** | Windows 10（1809+）/ Windows 11 | 官方商店 | 微软官方受信任签名（`9NTL1MQ8FVW0`） | [前往微软商店安装](https://apps.microsoft.com/detail/9NTL1MQ8FVW0) |
-| **`FormatGuard_Universal.zip`（全兼容通用绿色包）** | **Windows 7 SP1（32/64 位）**、Win8、Win10、Win11 全通吃 | 19.42 MB | `30DFE5CF16C0978D42E9BF7999EFA6F7BE2D70AD1624242EAD7829EA02DBE443` | [Releases 页面下载](../../releases/latest) |
+| 版本 | 适用操作系统 | 体积 | 下载入口 |
+| :--- | :--- | :---: | :--- |
+| **Microsoft Store 微软应用商店版** | Windows 10（1809+）/ Windows 11（微软官方签名 `9NTL1MQ8FVW0`） | 官方商店 | **[前往微软商店安装 ↗](https://apps.microsoft.com/detail/9NTL1MQ8FVW0)** |
+| **`FormatGuard_Universal.zip`** | **Windows 7 SP1（32/64 位）**、Win8、Win10、Win11 全通吃 | 19.42 MB | **[直接下载 ZIP ↗](../../releases/download/v1.1.0/FormatGuard_Universal.zip)** |
 
-> **如何核验下载包未被篡改（PowerShell）**：
+> **如何核验下载包未被篡改（PowerShell `SHA-256`）**：
 > ```powershell
 > Get-FileHash .\FormatGuard_Universal.zip -Algorithm SHA256
 > ```
-> 核对结果与上表及 [SHA256SUMS.txt](SHA256SUMS.txt) 完全一致即可放心运行。
+> 校验值：`30DFE5CF16C0978D42E9BF7999EFA6F7BE2D70AD1624242EAD7829EA02DBE443`（同步见 [SHA256SUMS.txt](SHA256SUMS.txt)）
 
 ---
 
