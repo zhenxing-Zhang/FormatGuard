@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="248" height="50" viewBox="0 0 248 50" role="img" aria-label="Download Universal Portable ZIP">
+  <rect x="0.5" y="0.5" width="247" height="49" rx="10" fill="#0d9468" stroke="#10b981"/>
+  <g transform="translate(18, 14)" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M11 2v13"/>
+    <path d="M5.5 10.5L11 16l5.5-5.5"/>
+    <path d="M3 20h16"/>
+  </g>
+  <text x="52" y="20" fill="#d1fae5" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">Win7–Win11 · 19.42 MB</text>
+  <text x="52" y="38" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="700">Universal Portable ZIP</text>
+</svg>

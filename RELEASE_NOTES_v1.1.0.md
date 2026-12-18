@@ -1,8 +1,18 @@
 # FormatGuard (`格审`) `v1.1.0` — Official Release Notes
 
-> **Microsoft Store (Win10/11 1-Click Official Install — Zero SmartScreen Popups)**:  
-> 👉 **https://apps.microsoft.com/detail/9NTL1MQ8FVW0**  
-> **Official Website (`GuardShelf`)**: https://zhenxing-zhang.github.io/
+<p>
+  <a href="https://apps.microsoft.com/detail/9NTL1MQ8FVW0">
+    <img src="https://raw.githubusercontent.com/zhenxing-Zhang/FormatGuard/main/assets/badge_ms_store_en.svg" alt="Get it free from Microsoft Store" height="46" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/zhenxing-Zhang/FormatGuard/releases/download/v1.1.0/FormatGuard_Universal.zip">
+    <img src="https://raw.githubusercontent.com/zhenxing-Zhang/FormatGuard/main/assets/badge_portable_en.svg" alt="Download Universal Portable ZIP" height="46" />
+  </a>
+</p>
+
+> **Microsoft Store (Win10/11 1-Click Official Install — Microsoft-Signed, Zero SmartScreen Popups)**:  
+> 👉 **[https://apps.microsoft.com/detail/9NTL1MQ8FVW0](https://apps.microsoft.com/detail/9NTL1MQ8FVW0)**  
+> **Official Website (`GuardShelf`)**: [https://zhenxing-zhang.github.io/](https://zhenxing-zhang.github.io/)
 
 ---
 

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="50" viewBox="0 0 256 50" role="img" aria-label="下载全兼容绿色便携包">
+  <rect x="0.5" y="0.5" width="255" height="49" rx="10" fill="#0d9468" stroke="#10b981"/>
+  <g transform="translate(18, 14)" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M11 2v13"/>
+    <path d="M5.5 10.5L11 16l5.5-5.5"/>
+    <path d="M3 20h16"/>
+  </g>
+  <text x="52" y="20" fill="#d1fae5" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="11" font-weight="600">Win7–Win11 全兼容 · 19.42 MB</text>
+  <text x="52" y="38" fill="#ffffff" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="16" font-weight="700">下载绿色全兼容便携包</text>
+</svg>

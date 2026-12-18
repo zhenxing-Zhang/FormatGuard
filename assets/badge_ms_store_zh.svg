@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="50" viewBox="0 0 256 50" role="img" aria-label="微软应用商店免费安装 Microsoft Store">
+  <rect x="0.5" y="0.5" width="255" height="49" rx="10" fill="#0f172a" stroke="#334155"/>
+  <g transform="translate(18, 13)">
+    <rect x="0" y="0" width="10.5" height="10.5" rx="1.2" fill="#f25022"/>
+    <rect x="12.5" y="0" width="10.5" height="10.5" rx="1.2" fill="#7fba00"/>
+    <rect x="0" y="12.5" width="10.5" height="10.5" rx="1.2" fill="#00a4ef"/>
+    <rect x="12.5" y="12.5" width="10.5" height="10.5" rx="1.2" fill="#ffb900"/>
+  </g>
+  <text x="54" y="20" fill="#cbd5e1" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="11" font-weight="600">微软官方签名 · 一键安装</text>
+  <text x="54" y="38" fill="#ffffff" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="16" font-weight="700">微软应用商店免费装</text>
+</svg>

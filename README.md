@@ -10,8 +10,18 @@
 
 **Version: `v1.1.0`** · **Part of [GuardShelf (`格盾工具架`)](https://zhenxing-zhang.github.io/)** · **Zero Cloud / Zero AI Hallucinations** · **10,000+ Page Ready** · **Windows 7 (32-bit) – Windows 11 (64-bit)**
 
-🏪 **[Install Free on Microsoft Store](https://apps.microsoft.com/detail/9NTL1MQ8FVW0)** ｜ 🌐 **[Official Website (`GuardShelf`)](https://zhenxing-zhang.github.io/)** ｜ ⬇️ **[Download Portable ZIP](../../releases/latest)**  
-📘 **[English User Manual](docs/USER_MANUAL_EN.md)** ｜ 📘 **[中文完整使用手册](docs/USER_MANUAL_ZH.md)** ｜ 📜 **[License](LICENSE.txt)**
+<p>
+  <a href="https://apps.microsoft.com/detail/9NTL1MQ8FVW0">
+    <img src="assets/badge_ms_store_en.svg" alt="Get it free from Microsoft Store" height="48" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/zhenxing-Zhang/FormatGuard/releases/download/v1.1.0/FormatGuard_Universal.zip">
+    <img src="assets/badge_portable_en.svg" alt="Download Universal Portable ZIP (Win7-Win11)" height="48" />
+  </a>
+</p>
+
+🏪 **Microsoft Store**: **[https://apps.microsoft.com/detail/9NTL1MQ8FVW0](https://apps.microsoft.com/detail/9NTL1MQ8FVW0)** ｜ 🌐 **[Official Website (`GuardShelf`)](https://zhenxing-zhang.github.io/)**  
+📘 **[English User Manual](docs/USER_MANUAL_EN.md)** ｜ 📘 **[中文完整使用手册](docs/USER_MANUAL_ZH.md)** ｜ ⬇️ **[All Releases](../../releases/latest)** ｜ 📜 **[License](LICENSE.txt)**
 
 </div>
 
