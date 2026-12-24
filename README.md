@@ -8,14 +8,14 @@
 
 ### 🌐 **English** ｜ **[简体中文](README_ZH.md)**
 
-**Version: `v1.1.0`** · **Part of [GuardShelf (`格盾工具架`)](https://zhenxing-zhang.github.io/)** · **Zero Cloud / Zero AI Hallucinations** · **10,000+ Page Ready** · **Windows 7 (32-bit) – Windows 11 (64-bit)**
+**Version: `v1.1.1`** · **Part of [GuardShelf (`格盾工具架`)](https://zhenxing-zhang.github.io/)** · **Zero Cloud / Zero AI Hallucinations** · **10,000+ Page Ready** · **Windows 7 (32-bit) – Windows 11 (64-bit)**
 
 <p>
   <a href="https://apps.microsoft.com/detail/9NTL1MQ8FVW0">
     <img src="assets/badge_ms_store_en.svg" alt="Get it free from Microsoft Store" height="48" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://github.com/zhenxing-Zhang/FormatGuard/releases/download/v1.1.0/FormatGuard_Universal.zip">
+  <a href="https://github.com/zhenxing-Zhang/FormatGuard/releases/download/v1.1.1/FormatGuard_Universal.zip">
     <img src="assets/badge_portable_en.svg" alt="Download Universal Portable ZIP (Win7-Win11)" height="48" />
   </a>
 </p>
@@ -40,7 +40,7 @@
 
 ![FormatGuard Animated Workflow Preview](assets/demo_preview.gif)
 
-🎬 **NEW `v1.1.0` Full `27:08` 24-Chapter 1080p Detailed Walkthrough (Natural Spoken English Voiceover + Pure English UI + Dual EN/ZH Subtitles + 24 Native MP4 Chapters + Offline Click-to-Jump HTML Player, `83.17 MB`)**: Download `FormatGuard_v1.1.0_Detailed_Tutorial_1080p_Bilingual.mp4` + `FormatGuard_v1.1.0_Tutorial_Player_Bilingual.html` from **[Releases](../../releases/latest)**  
+🎬 **NEW `v1.1.1` Full `27:04` 24-Chapter 1080p Detailed Walkthrough (Natural Spoken English Voiceover + Pure English UI + Dual EN/ZH Subtitles + 24 Native MP4 Chapters + Offline Click-to-Jump HTML Player, `83.98 MB`)**: Download `FormatGuard_v1.1.1_Detailed_Tutorial_1080p_Bilingual.mp4` + `FormatGuard_v1.1.1_Tutorial_Player_Bilingual.html` from **[Releases](../../releases/latest)**  
 🎬 **Quick `04:37` Overview**: `FormatGuard_Demo_Tutorial_1080p_Bilingual.mp4` ([Script & SRT](docs/video/VIDEO_SCRIPT_BILINGUAL.md))
 
 </div>
@@ -66,7 +66,7 @@
 
 ---
 
-## 2. Quick Download (`v1.1.0` Microsoft Store & Universal All-in-One Portable)
+## 2. Quick Download (`v1.1.1` Microsoft Store & Universal All-in-One Portable)
 
 - **Recommended for Windows 10 / 11 (1-Click Official Install, Microsoft-Signed, Zero SmartScreen Popups)**:  
   👉 **[Get FormatGuard Free on Microsoft Store (`9NTL1MQ8FVW0`)](https://apps.microsoft.com/detail/9NTL1MQ8FVW0)**
@@ -75,13 +75,13 @@
 | Edition | Supported Windows Versions | Size | Download |
 | :--- | :--- | :---: | :--- |
 | **Microsoft Store Edition** | Windows 10 (1809+) / Windows 11 (Microsoft-Signed `9NTL1MQ8FVW0`) | Official Store | **[Install on Store ↗](https://apps.microsoft.com/detail/9NTL1MQ8FVW0)** |
-| **`FormatGuard_Universal.zip`** | **Windows 7 SP1 (32/64-bit)**, Win8, Win10, Win11 (All-in-One) | 19.42 MB | **[Download ZIP ↗](../../releases/download/v1.1.0/FormatGuard_Universal.zip)** |
+| **`FormatGuard_Universal.zip`** | **Windows 7 SP1 (32/64-bit)**, Win8, Win10, Win11 (All-in-One) | 19.94 MB | **[Download ZIP ↗](../../releases/download/v1.1.1/FormatGuard_Universal.zip)** |
 
 > **Verify Archive Integrity (`SHA-256`, PowerShell)**:
 > ```powershell
 > Get-FileHash .\FormatGuard_Universal.zip -Algorithm SHA256
 > ```
-> Expected SHA-256: `30DFE5CF16C0978D42E9BF7999EFA6F7BE2D70AD1624242EAD7829EA02DBE443` ([SHA256SUMS.txt](SHA256SUMS.txt))
+> Expected SHA-256: `C7331A09A7B2D4497838F68E57EE19E4984443CE773FFF2EFBC3CD41E2EFE229` ([SHA256SUMS.txt](SHA256SUMS.txt))
 
 ---
 
@@ -110,7 +110,9 @@ Modern `.docx` files follow the open international **OOXML (ISO/IEC 29500)** sta
 
 ---
 
-## 5. Core Highlights (`v1.1.0`)
+## 5. Core Highlights (`v1.1.1`)
+
+- **Zero-False-Alarm First Launch (`Basic Check`) & 6-Partition Master Toggles**: Opens cleanly in **Basic Check (Punct & Spaces Only)** by default so any document has zero false style alarms until you import a template or opt in; includes **Blank Rule Card (All Checks Off)**, one-click **`Punct Only` / `Uncheck All`** scope buttons, and independent master checkboxes on every Rule Card partition.
 
 - **100% Pure-Offline & Privacy-First**: Runs entirely locally with zero cloud APIs, zero document uploads, and zero background network calls — available via **Microsoft Store** and **zero-patch Win7 SP1 3-tier portable builds** (WebView2 → Offline Browser → Native Win32 Classic Desktop).
 - **1,000–10,000+ Page Mega-Document Chapter Mode & Zero-Tampering Export**: 1–2s hardware-adaptive streaming probe splits giant manuscripts cleanly with **100% audit parity** vs. Full-Doc Mode, locked-field read-only Word mirror, right-pane **Safe Text Edit** (locking equations, images & `SEQ`/`REF` fields into unbreakable capsules), and **O(1)-RAM streaming export + Zero-Tampering Integrity Gate**.

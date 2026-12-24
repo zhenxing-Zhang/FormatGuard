@@ -8,14 +8,14 @@
 
 ### 🌐 **[English](README.md)** ｜ **简体中文**
 
-**版本：`v1.1.0`** · **[格盾工具架 GuardShelf](https://zhenxing-zhang.github.io/) 旗舰 #01** · **纯离线零上传 · 直接改 XML 零 AI 幻觉** · **万页级流畅审修** · **Win7 32 位 ~ Win11 64 位全兼容**
+**版本：`v1.1.1`** · **[格盾工具架 GuardShelf](https://zhenxing-zhang.github.io/) 旗舰 #01** · **纯离线零上传 · 直接改 XML 零 AI 幻觉** · **万页级流畅审修** · **Win7 32 位 ~ Win11 64 位全兼容**
 
 <p>
   <a href="https://apps.microsoft.com/detail/9NTL1MQ8FVW0">
     <img src="assets/badge_ms_store_zh.svg" alt="微软应用商店免费安装 Microsoft Store" height="48" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://github.com/zhenxing-Zhang/FormatGuard/releases/download/v1.1.0/FormatGuard_Universal.zip">
+  <a href="https://github.com/zhenxing-Zhang/FormatGuard/releases/download/v1.1.1/FormatGuard_Universal.zip">
     <img src="assets/badge_portable_zh.svg" alt="下载绿色全兼容便携包 FormatGuard_Universal.zip" height="48" />
   </a>
 </p>
@@ -39,7 +39,7 @@
 
 ![格审 FormatGuard 全流程动态演示](assets/demo_preview.gif)
 
-🎬 **最新 `v1.1.0` 完整 `27:08` 全 24 章 1080p 精讲教程（自然英文口语配音 + 全英文实机界面 + 中英双语精准字幕 + 24 组原生章节书签 + 离线双语目录跳转播放页，`83.17 MB`）**：请在 **[Releases 页面](../../releases/latest)** 下载 `FormatGuard_v1.1.0_Detailed_Tutorial_1080p_Bilingual.mp4` 及配套 `FormatGuard_v1.1.0_Tutorial_Player_Bilingual.html`  
+🎬 **最新 `v1.1.1` 完整 `27:04` 全 24 章 1080p 精讲教程（自然英文口语配音 + 全英文实机界面 + 中英双语精准字幕 + 24 组原生章节书签 + 离线双语目录跳转播放页，`83.98 MB`）**：请在 **[Releases 页面](../../releases/latest)** 下载 `FormatGuard_v1.1.1_Detailed_Tutorial_1080p_Bilingual.mp4` 及配套 `FormatGuard_v1.1.1_Tutorial_Player_Bilingual.html`  
 🎬 **快速上手 `04:37` 双语精简演示**：`FormatGuard_Demo_Tutorial_1080p_Bilingual.mp4`（[配套脚本与字幕](docs/video/VIDEO_SCRIPT_BILINGUAL.md)）
 
 </div>
@@ -67,7 +67,7 @@
 
 ---
 
-## 二、快速下载（`v1.1.0` 微软应用商店 & 绿色全兼容通用包）
+## 二、快速下载（`v1.1.1` 微软应用商店 & 绿色全兼容通用包）
 
 - **Win10 / Win11 首选（微软官方签名，免费一键安装，彻底消除系统未签名提示）**：  
   👉 **[Microsoft Store 微软应用商店一键安装（`9NTL1MQ8FVW0`）](https://apps.microsoft.com/detail/9NTL1MQ8FVW0)**
@@ -76,13 +76,13 @@
 | 版本 | 适用操作系统 | 体积 | 下载入口 |
 | :--- | :--- | :---: | :--- |
 | **Microsoft Store 微软应用商店版** | Windows 10（1809+）/ Windows 11（微软官方签名 `9NTL1MQ8FVW0`） | 官方商店 | **[前往微软商店安装 ↗](https://apps.microsoft.com/detail/9NTL1MQ8FVW0)** |
-| **`FormatGuard_Universal.zip`** | **Windows 7 SP1（32/64 位）**、Win8、Win10、Win11 全通吃 | 19.42 MB | **[直接下载 ZIP ↗](../../releases/download/v1.1.0/FormatGuard_Universal.zip)** |
+| **`FormatGuard_Universal.zip`** | **Windows 7 SP1（32/64 位）**、Win8、Win10、Win11 全通吃 | 19.94 MB | **[直接下载 ZIP ↗](../../releases/download/v1.1.1/FormatGuard_Universal.zip)** |
 
 > **如何核验下载包未被篡改（PowerShell `SHA-256`）**：
 > ```powershell
 > Get-FileHash .\FormatGuard_Universal.zip -Algorithm SHA256
 > ```
-> 校验值：`30DFE5CF16C0978D42E9BF7999EFA6F7BE2D70AD1624242EAD7829EA02DBE443`（同步见 [SHA256SUMS.txt](SHA256SUMS.txt)）
+> 校验值：`C7331A09A7B2D4497838F68E57EE19E4984443CE773FFF2EFBC3CD41E2EFE229`（同步见 [SHA256SUMS.txt](SHA256SUMS.txt)）
 
 ---
 
@@ -111,7 +111,9 @@
 
 ---
 
-## 五、核心亮点（`v1.1.0`）
+## 五、核心亮点（`v1.1.1`）
+
+- **首次打开零误报（「基础体检」）+ 六分区独立总开关**：首次启动默认仅查客观标点与空格硬伤（字体、字号、页边距、表格与公式默认全部不勾选，绝不乱报样式错误），预设置顶新增「空白规则卡（全部不检查）」，规则卡顶部新增「仅查标点空格 / 全部不检查」快捷切换与六大分区各自独立总开关。
 
 - **100% 纯离线零上传 + 微软商店 & Win7 零补丁全兼容**：完全本地运行、平时零后台联网；Win10/11 可从 **Microsoft Store** 一键安装，Win7 SP1 老机便携版内置零 CRT 外壳 + 微软原版 UCRT + 三层界面自动兜底（WebView2 → 本地离线浏览器 → 纯 Win32 经典桌面），开箱即用。
 - **千页/上万页超大文档智能分章 + 零篡改流式导出**：1～2 秒流式预检按本机硬件自适应分章，与整篇审查 **100% 严格等价**；内嵌 Word 采用锁域只读镜像保护全篇交叉引用，右侧**「安全改字」**将公式/图片/`SEQ`/`REF` 域锁为保护胶囊；支持 **O(1) 低内存流式导出 + 整篇/分章统一的零篡改结构门禁校验**。
