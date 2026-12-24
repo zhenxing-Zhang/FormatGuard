@@ -8,14 +8,14 @@
 
 ### 🌐 **English** ｜ **[简体中文](README_ZH.md)**
 
-**Version: `v1.1.1`** · **Part of [GuardShelf (`格盾工具架`)](https://zhenxing-zhang.github.io/)** · **Zero Cloud / Zero AI Hallucinations** · **10,000+ Page Ready** · **Windows 7 (32-bit) – Windows 11 (64-bit)**
+**Version: `v1.2.0`** · **Part of [GuardShelf (`格盾工具架`)](https://zhenxing-zhang.github.io/)** · **Zero Cloud / Zero AI Hallucinations** · **10,000+ Page Ready** · **Windows 7 (32-bit) – Windows 11 (64-bit)**
 
 <p>
   <a href="https://apps.microsoft.com/detail/9NTL1MQ8FVW0">
     <img src="assets/badge_ms_store_en.svg" alt="Get it free from Microsoft Store" height="48" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://github.com/zhenxing-Zhang/FormatGuard/releases/download/v1.1.1/FormatGuard_Universal.zip">
+  <a href="https://github.com/zhenxing-Zhang/FormatGuard/releases/download/v1.2.0/FormatGuard_Universal.zip">
     <img src="assets/badge_portable_en.svg" alt="Download Universal Portable ZIP (Win7-Win11)" height="48" />
   </a>
 </p>
@@ -56,17 +56,21 @@
 | ![Finish Review Multi-Version Export Modal](assets/screenshots_en/en_03_finish_review_modal.png) | ![Standalone Repaired Workbench with Revision Balloons](assets/screenshots_en/en_02_workbench_detail_repaired.png) |
 
 <details>
-<summary>Click to view more screenshots: Lightweight Rule Card &amp; Template Dropdown</summary>
+<summary>Click to view more screenshots: Office Backstage Start, Editable Template Library &amp; 6-Tab Rule Card</summary>
 
-| Lightweight Rule Card · Strictly Aligned with Word Options | Multi-Source Template Library & Import Menu |
+| Office Backstage Start Screen · Staged Import | Editable Built-in &amp; Saved Template Library |
 | :---: | :---: |
-| ![Lightweight Rule Card](assets/screenshots_en/en_04_rule_card.png) | ![Template Import Dropdown](assets/screenshots_en/en_00b_template_menu.png) |
+| ![Office Backstage Start Screen](assets/screenshots_en/en_00_home_dropzone.png) | ![Editable Template Library](assets/screenshots_en/en_00b_template_menu.png) |
+
+| 6-Tab Visual Rule Card · Strictly Aligned with Word Options |
+| :---: |
+| ![Lightweight Rule Card](assets/screenshots_en/en_04_rule_card.png) |
 
 </details>
 
 ---
 
-## 2. Quick Download (`v1.1.1` Microsoft Store & Universal All-in-One Portable)
+## 2. Quick Download (`v1.2.0` Microsoft Store & Universal All-in-One Portable)
 
 - **Recommended for Windows 10 / 11 (1-Click Official Install, Microsoft-Signed, Zero SmartScreen Popups)**:  
   👉 **[Get FormatGuard Free on Microsoft Store (`9NTL1MQ8FVW0`)](https://apps.microsoft.com/detail/9NTL1MQ8FVW0)**
@@ -75,13 +79,13 @@
 | Edition | Supported Windows Versions | Size | Download |
 | :--- | :--- | :---: | :--- |
 | **Microsoft Store Edition** | Windows 10 (1809+) / Windows 11 (Microsoft-Signed `9NTL1MQ8FVW0`) | Official Store | **[Install on Store ↗](https://apps.microsoft.com/detail/9NTL1MQ8FVW0)** |
-| **`FormatGuard_Universal.zip`** | **Windows 7 SP1 (32/64-bit)**, Win8, Win10, Win11 (All-in-One) | 19.94 MB | **[Download ZIP ↗](../../releases/download/v1.1.1/FormatGuard_Universal.zip)** |
+| **`FormatGuard_Universal.zip`** | **Windows 7 SP1 (32/64-bit)**, Win8, Win10, Win11 (All-in-One) | 20.01 MB | **[Download ZIP ↗](../../releases/download/v1.2.0/FormatGuard_Universal.zip)** |
 
 > **Verify Archive Integrity (`SHA-256`, PowerShell)**:
 > ```powershell
 > Get-FileHash .\FormatGuard_Universal.zip -Algorithm SHA256
 > ```
-> Expected SHA-256: `C7331A09A7B2D4497838F68E57EE19E4984443CE773FFF2EFBC3CD41E2EFE229` ([SHA256SUMS.txt](SHA256SUMS.txt))
+> Expected SHA-256: `68603328C0571FF9D63CD0B854EA8CC69783373FA643D9E6E16142765451DB20` ([SHA256SUMS.txt](SHA256SUMS.txt))
 
 ---
 
@@ -110,9 +114,10 @@ Modern `.docx` files follow the open international **OOXML (ISO/IEC 29500)** sta
 
 ---
 
-## 5. Core Highlights (`v1.1.1`)
+## 5. Core Highlights (`v1.2.0`)
 
-- **Zero-False-Alarm First Launch (`Basic Check`) & 6-Partition Master Toggles**: Opens cleanly in **Basic Check (Punct & Spaces Only)** by default so any document has zero false style alarms until you import a template or opt in; includes **Blank Rule Card (All Checks Off)**, one-click **`Punct Only` / `Uncheck All`** scope buttons, and independent master checkboxes on every Rule Card partition.
+- **Microsoft Office Classic Blue UI, Backstage Staged Import & Editable Templates**: Clean `#185ABD` native desktop design with uniform `38px` command bar, Word-style horizontal ruler, `26px` bottom status bar, `Ctrl + Mouse Wheel` font-size zoom, 2-page Backstage Start Screen (`Open Document` with in-place file staging & unconfigured-template confirmation + `Format Rules` studio), and full in-place Edit / Delete / Restore support across all built-in and saved templates.
+- **Zero-False-Alarm First Launch (`Basic Audit`) & 6-Partition Master Toggles**: Opens cleanly in **Basic Audit (Punct & Spaces Only)** by default so any document has zero false style alarms until you import a template or opt in; includes **Blank Rule Card (All Checks Off)**, one-click **`Punct Only` / `Uncheck All`** scope buttons, and independent master checkboxes on every Rule Card partition.
 
 - **100% Pure-Offline & Privacy-First**: Runs entirely locally with zero cloud APIs, zero document uploads, and zero background network calls — available via **Microsoft Store** and **zero-patch Win7 SP1 3-tier portable builds** (WebView2 → Offline Browser → Native Win32 Classic Desktop).
 - **1,000–10,000+ Page Mega-Document Chapter Mode & Zero-Tampering Export**: 1–2s hardware-adaptive streaming probe splits giant manuscripts cleanly with **100% audit parity** vs. Full-Doc Mode, locked-field read-only Word mirror, right-pane **Safe Text Edit** (locking equations, images & `SEQ`/`REF` fields into unbreakable capsules), and **O(1)-RAM streaming export + Zero-Tampering Integrity Gate**.
